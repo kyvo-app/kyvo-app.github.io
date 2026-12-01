@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-01T18:01:25Z",
+ "updated_at": "2026-12-01T18:10:30Z",
  "items": [
   {
    "k": "solana:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
@@ -11,77 +11,78 @@
    "pair": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
    "img": "https://cdn.dexscreener.com/cms/images/ZrYeLBHVyK_v6fGQ?width=800&height=800&quality=95&format=auto",
    "kind": "runner",
-   "at": 1796147649334,
-   "px0": 0.015,
-   "mc0": 15008401,
-   "h1": 24.93,
-   "m5": 4.54,
-   "age_h": 1706.151,
-   "vol1h": 209575.32,
-   "h6": 28.22,
-   "badge": "trend",
+   "at": 1796148427623,
+   "px0": 0.01714,
+   "mc0": 17142206,
+   "h1": 42.62,
+   "m5": 1.73,
+   "age_h": 1706.365,
+   "vol1h": 352612.58,
+   "h6": 51.36,
+   "badge": "big",
    "kol": null,
    "top_pct": 3.0,
    "top_is": null,
    "concentrated": false,
    "evidence": [],
    "tweeted_by": [],
-   "buyers1h": 334,
-   "big": null,
-   "tweet": null,
-   "trend": {
-    "h1": 24.93,
-    "h6": 28.22,
-    "h24": 76.45,
-    "holders": 162548,
-    "t10": 19.1,
-    "t1": 3.0,
-    "br": 0.64,
-    "ins": 15,
-    "vup": 3.2
+   "buyers1h": 508,
+   "big": {
+    "h1": 42.62,
+    "h6": 51.36,
+    "acc": 11.4,
+    "txAcc": 3.9,
+    "br": 0.61
    },
+   "tweet": null,
+   "trend": null,
    "snap": {
-    "liq": 497317.72,
-    "vol1h": 209575.32,
-    "h1": 24.93,
-    "m5": 4.54,
-    "tx1h": 872,
-    "age_h": 1706.151,
-    "created": 1790005506683
+    "liq": 531336.51,
+    "vol1h": 352612.58,
+    "h1": 42.62,
+    "m5": 1.73,
+    "tx1h": 1370,
+    "age_h": 1706.365,
+    "created": 1790005514558
+   },
+   "pd": {
+    "b": 0,
+    "ath": 17142206,
+    "w": false
    },
    "pred": {
-    "G": 0.276,
+    "G": 0.245,
     "scen": "low",
-    "sc": 100,
-    "as": false,
+    "sc": 75,
+    "as": true,
     "h": {
      "0.5": [
       1,
       4,
       -1,
-      39
+      37
      ],
      "1": [
       2,
       6,
       -1,
-      37
+      36
      ],
      "3": [
       3,
-      11,
-      -2,
-      32
+      10,
+      -3,
+      31
      ],
      "6": [
       4,
       15,
       -5,
-      24
+      23
      ],
      "8": [
       4,
-      18,
+      17,
       -7,
       18
      ]
