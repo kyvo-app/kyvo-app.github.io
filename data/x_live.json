@@ -1,7 +1,7 @@
 {
  "source": "FxTwitter public API (api.fxtwitter.com) — unofficial X mirror, no key; coins via DexScreener, candles via GeckoTerminal",
- "updated_at": "2026-12-11T17:16:12Z",
- "accounts_read": 5,
+ "updated_at": "2026-12-11T17:18:52Z",
+ "accounts_read": 2,
  "accounts": [
   "orangie",
   "Quanterty",
@@ -80,16 +80,45 @@
    "created_at": "2026-12-11T17:13:35Z",
    "ts": 1797009215,
    "metrics": {
-    "likes": 437,
-    "reposts": 69,
-    "replies": 88,
-    "quotes": 9,
-    "bookmarks": 16,
-    "views": 267911
+    "likes": 1122,
+    "reposts": 182,
+    "replies": 204,
+    "quotes": 20,
+    "bookmarks": 34,
+    "views": 335046
    },
-   "metrics_at": "2026-12-11T17:15:45+00:00",
-   "coin_match": "none",
-   "coins": [],
+   "metrics_at": "2026-12-11T17:18:10+00:00",
+   "coin_match": "related",
+   "coins": [
+    {
+     "chain": "solana",
+     "address": "3kpqFWnhaT7QxY8Z7j2oJmLNgSArFYLSqmHaweUDmkNE",
+     "symbol": "PAYOLA",
+     "name": "Payola",
+     "image": null,
+     "mcap": 0.03,
+     "liquidity": null,
+     "price_usd": 2.566e-11,
+     "change_h24": null,
+     "volume_h24": null,
+     "pair": "45UDA7Thz65jXq7CLkV51nxXF4yX2T5n1ugHu6PJx1bT",
+     "dex": "pumpswap",
+     "pair_created_at": 1797009333000,
+     "dexscreener": "https://dexscreener.com/solana/45uda7thz65jxq7clkv51nxxf4yx2t5n1ughu6pjx1bt",
+     "kyvo": true,
+     "rel": "related",
+     "kw": "payola",
+     "match": "related",
+     "alts": 1,
+     "pre_launch": true,
+     "px_at_launch": 4.109323611831943e-05,
+     "vol_after": 34152,
+     "hours_after": 0.08,
+     "measured_at": 1797009373,
+     "chg_since_launch": -100.0,
+     "pumping": false
+    }
+   ],
    "first_seen": 1797009222,
    "kw": [
     "bill",
@@ -511,11 +540,11 @@
      "symbol": "Punch",
      "name": "パンチ",
      "image": "https://cdn.dexscreener.com/cms/images/CVi3QwMQm9r2tYOk?width=800&height=800&quality=95&format=auto",
-     "mcap": 3876933,
-     "liquidity": 418936.5,
-     "price_usd": 0.003878,
-     "change_h24": 661,
-     "volume_h24": 11105470.26,
+     "mcap": 3489082,
+     "liquidity": 397027.92,
+     "price_usd": 0.00349,
+     "change_h24": 587,
+     "volume_h24": 11132431.36,
      "pair": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
      "dex": "pumpswap",
      "pair_created_at": 1770282065000,
@@ -530,7 +559,7 @@
      "vol_after": 414309,
      "hours_after": 0.74,
      "measured_at": 1797009070,
-     "chg_since_tweet": 4.7
+     "chg_since_tweet": -5.8
     }
    ],
    "first_seen": 1797008920,
@@ -938,14 +967,14 @@
    "created_at": "2026-12-11T16:07:01Z",
    "ts": 1797005221,
    "metrics": {
-    "likes": 4451,
-    "reposts": 362,
-    "replies": 730,
+    "likes": 4547,
+    "reposts": 372,
+    "replies": 734,
     "quotes": 57,
-    "bookmarks": 344,
-    "views": 672452
+    "bookmarks": 353,
+    "views": 683456
    },
-   "metrics_at": "2026-12-11T17:15:45+00:00",
+   "metrics_at": "2026-12-11T17:18:10+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797005596,
@@ -1067,14 +1096,14 @@
    "created_at": "2026-12-11T16:02:14Z",
    "ts": 1797004934,
    "metrics": {
-    "likes": 23320,
-    "reposts": 3289,
-    "replies": 954,
-    "quotes": 141,
-    "bookmarks": 333,
-    "views": 219837
+    "likes": 24166,
+    "reposts": 3387,
+    "replies": 977,
+    "quotes": 148,
+    "bookmarks": 343,
+    "views": 228211
    },
-   "metrics_at": "2026-12-11T17:15:45+00:00",
+   "metrics_at": "2026-12-11T17:18:10+00:00",
    "coin_match": "related",
    "coins": [
     {
@@ -1278,14 +1307,14 @@
    "created_at": "2026-12-11T15:49:35Z",
    "ts": 1797004175,
    "metrics": {
-    "likes": 3059,
-    "reposts": 357,
-    "replies": 612,
+    "likes": 3099,
+    "reposts": 363,
+    "replies": 614,
     "quotes": 50,
-    "bookmarks": 112,
-    "views": 725178
+    "bookmarks": 116,
+    "views": 732716
    },
-   "metrics_at": "2026-12-11T17:15:45+00:00",
+   "metrics_at": "2026-12-11T17:18:10+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797005596,
@@ -1404,14 +1433,14 @@
    "created_at": "2026-12-11T15:39:56Z",
    "ts": 1797003596,
    "metrics": {
-    "likes": 4874,
-    "reposts": 110,
-    "replies": 137,
+    "likes": 4969,
+    "reposts": 112,
+    "replies": 138,
     "quotes": 11,
     "bookmarks": 33,
-    "views": 113072
+    "views": 115125
    },
-   "metrics_at": "2026-12-11T17:15:45+00:00",
+   "metrics_at": "2026-12-11T17:18:10+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797005596,
@@ -1597,14 +1626,14 @@
    "created_at": "2026-12-11T15:31:06Z",
    "ts": 1797003066,
    "metrics": {
-    "likes": 1620,
+    "likes": 1637,
     "reposts": 62,
-    "replies": 150,
+    "replies": 149,
     "quotes": 11,
     "bookmarks": 19,
-    "views": 55298
+    "views": 55787
    },
-   "metrics_at": "2026-12-11T17:15:45+00:00",
+   "metrics_at": "2026-12-11T17:18:10+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797003037,
@@ -1707,7 +1736,7 @@
      "mcap": 2225583,
      "liquidity": 366201.48,
      "price_usd": 253.62,
-     "change_h24": -0.8,
+     "change_h24": -0.84,
      "volume_h24": 256157.52,
      "pair": "0x8AC92DA74AB5F3b1d024Dc1943Ad7e15Dc4179Ef",
      "dex": "uniswap",
@@ -2898,11 +2927,11 @@
      "symbol": "MarsCoin",
      "name": "MarsCoin",
      "image": "https://cdn.dexscreener.com/cms/images/u4Cazq0Q1QaUwZ1Z?width=800&height=800&quality=95&format=auto",
-     "mcap": 41161136,
-     "liquidity": 99440.74,
-     "price_usd": 0.04117,
-     "change_h24": 13.96,
-     "volume_h24": 372084.48,
+     "mcap": 41362811,
+     "liquidity": 99660.82,
+     "price_usd": 0.04137,
+     "change_h24": 14.62,
+     "volume_h24": 372405.54,
      "pair": "0x94F3ed36706c746ad59fAdCAF271b7431AB1D8F1",
      "dex": "pancakeswap",
      "pair_created_at": 1785158591000,
@@ -2916,7 +2945,7 @@
      "vol_after": 136175,
      "hours_after": 5.84,
      "measured_at": 1797008760,
-     "chg_since_tweet": 1.9,
+     "chg_since_tweet": 2.4,
      "pumping": false
     }
    ],
@@ -3164,11 +3193,11 @@
      "symbol": "PONS",
      "name": "Pons",
      "image": "https://cdn.dexscreener.com/cms/images/dkmXs8KYMyMXjuU1?width=800&height=800&quality=95&format=auto",
-     "mcap": 78505820,
-     "liquidity": 1277900.65,
+     "mcap": 78505819,
+     "liquidity": 1277900.64,
      "price_usd": 0.1177,
-     "change_h24": 8.91,
-     "volume_h24": 422428.6,
+     "change_h24": 8.53,
+     "volume_h24": 422428.67,
      "pair": "0x10CC6BD38112cAc182db90B6a71d8Bb5939526bA",
      "dex": "uniswap",
      "pair_created_at": 1783975341000,
@@ -3750,12 +3779,12 @@
    "metrics": {
     "likes": 266,
     "reposts": 6,
-    "replies": 116,
+    "replies": 117,
     "quotes": 1,
     "bookmarks": 3,
-    "views": 59194
+    "views": 59263
    },
-   "metrics_at": "2026-12-11T17:15:45+00:00",
+   "metrics_at": "2026-12-11T17:18:10+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1796983159,
@@ -3787,9 +3816,9 @@
     "replies": 53,
     "quotes": 0,
     "bookmarks": 3,
-    "views": 57595
+    "views": 57676
    },
-   "metrics_at": "2026-12-11T17:15:45+00:00",
+   "metrics_at": "2026-12-11T17:18:10+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1796983159,
@@ -3824,9 +3853,9 @@
     "replies": 48,
     "quotes": 4,
     "bookmarks": 0,
-    "views": 51022
+    "views": 51085
    },
-   "metrics_at": "2026-12-11T17:15:45+00:00",
+   "metrics_at": "2026-12-11T17:18:10+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1796983159,
@@ -4110,9 +4139,9 @@
     "replies": 155,
     "quotes": 10,
     "bookmarks": 12,
-    "views": 61575
+    "views": 61633
    },
-   "metrics_at": "2026-12-11T17:15:45+00:00",
+   "metrics_at": "2026-12-11T17:18:10+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1796983159,
@@ -4818,9 +4847,9 @@
     "replies": 107,
     "quotes": 3,
     "bookmarks": 5,
-    "views": 57468
+    "views": 57515
    },
-   "metrics_at": "2026-12-11T17:15:45+00:00",
+   "metrics_at": "2026-12-11T17:18:10+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1796970659,
@@ -4975,14 +5004,14 @@
    "created_at": "2026-12-11T05:22:03Z",
    "ts": 1796966523,
    "metrics": {
-    "likes": 563,
+    "likes": 564,
     "reposts": 14,
     "replies": 66,
     "quotes": 2,
     "bookmarks": 39,
-    "views": 115892
+    "views": 116130
    },
-   "metrics_at": "2026-12-11T17:15:45+00:00",
+   "metrics_at": "2026-12-11T17:18:10+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1796967641,
