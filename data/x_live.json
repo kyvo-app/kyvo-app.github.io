@@ -1,7 +1,7 @@
 {
  "source": "FxTwitter public API (api.fxtwitter.com) — unofficial X mirror, no key; coins via DexScreener, candles via GeckoTerminal",
- "updated_at": "2026-12-15T14:29:36Z",
- "accounts_read": 1,
+ "updated_at": "2026-12-15T14:38:06Z",
+ "accounts_read": 6,
  "accounts": [
   "orangie",
   "Quanterty",
@@ -545,8 +545,37 @@
     "views": 5594
    },
    "metrics_at": "2026-12-15T14:25:31+00:00",
-   "coin_match": "none",
-   "coins": [],
+   "coin_match": "related",
+   "coins": [
+    {
+     "chain": "solana",
+     "address": "85iNzRmsHkRSoB7z1We4owqBa4DkopsUWf5dtD1Apump",
+     "symbol": "SANTA",
+     "name": "Santa Hat Cult",
+     "image": null,
+     "mcap": 35948,
+     "liquidity": 10923.29,
+     "price_usd": 3.594e-05,
+     "change_h24": 55.24,
+     "volume_h24": 13372.09,
+     "pair": "Ezo6qRndHtmzXTyei1ySgFb7jTnCHVj1zpYQCBaqVh6x",
+     "dex": "pumpswap",
+     "pair_created_at": 1797344954000,
+     "dexscreener": "https://dexscreener.com/solana/ezo6qrndhtmzxtyei1ysgfb7jtnchvj1zpyqcbaqvh6x",
+     "kyvo": true,
+     "rel": "related",
+     "kw": "santa",
+     "match": "related",
+     "alts": 0,
+     "pre_launch": true,
+     "px_at_launch": 2.304938327544542e-05,
+     "vol_after": 13454,
+     "hours_after": 1.0,
+     "measured_at": 1797345315,
+     "chg_since_launch": 55.9,
+     "pumping": true
+    }
+   ],
    "first_seen": 1797341866,
    "kw": [
     "santa",
@@ -574,14 +603,14 @@
    "created_at": "2026-12-15T13:33:32Z",
    "ts": 1797341612,
    "metrics": {
-    "likes": 351,
-    "reposts": 64,
-    "replies": 117,
-    "quotes": 14,
-    "bookmarks": 10,
-    "views": 20180
+    "likes": 395,
+    "reposts": 73,
+    "replies": 132,
+    "quotes": 16,
+    "bookmarks": 11,
+    "views": 21817
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797341866,
@@ -1180,11 +1209,11 @@
      "symbol": "USELESS",
      "name": "USELESS COIN",
      "image": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
-     "mcap": 85765776,
-     "liquidity": 2279163.49,
-     "price_usd": 0.08576,
-     "change_h24": 5.66,
-     "volume_h24": 412749.25,
+     "mcap": 85607371,
+     "liquidity": 2272815.52,
+     "price_usd": 0.0856,
+     "change_h24": 5.33,
+     "volume_h24": 427288.55,
      "pair": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
      "dex": "raydium",
      "pair_created_at": 1746886996000,
@@ -1195,10 +1224,10 @@
      "mention": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
      "px_at_tweet": 0.08549117444015289,
      "vol_1h_before": 86890,
-     "vol_after": 42502,
-     "hours_after": 0.87,
-     "measured_at": 1797342166,
-     "chg_since_tweet": 0.3,
+     "vol_after": 85996,
+     "hours_after": 1.75,
+     "measured_at": 1797345315,
+     "chg_since_tweet": 0.1,
      "pumping": false
     }
    ],
@@ -1240,11 +1269,11 @@
      "symbol": "USELESS",
      "name": "USELESS COIN",
      "image": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
-     "mcap": 85765776,
-     "liquidity": 2279163.49,
-     "price_usd": 0.08576,
-     "change_h24": 5.66,
-     "volume_h24": 412749.25,
+     "mcap": 85607371,
+     "liquidity": 2272815.52,
+     "price_usd": 0.0856,
+     "change_h24": 5.33,
+     "volume_h24": 427288.55,
      "pair": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
      "dex": "raydium",
      "pair_created_at": 1746886996000,
@@ -1259,7 +1288,7 @@
      "vol_after": 67458,
      "hours_after": 1.55,
      "measured_at": 1797344655,
-     "chg_since_tweet": 0.3
+     "chg_since_tweet": 0.1
     }
    ],
    "first_seen": 1797341866,
@@ -1697,14 +1726,14 @@
    "created_at": "2026-12-15T11:25:54Z",
    "ts": 1797333954,
    "metrics": {
-    "likes": 263,
+    "likes": 267,
     "reposts": 14,
-    "replies": 139,
+    "replies": 140,
     "quotes": 11,
     "bookmarks": 11,
-    "views": 58327
+    "views": 59631
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797335383,
@@ -1771,14 +1800,14 @@
    "created_at": "2026-12-15T11:16:37Z",
    "ts": 1797333397,
    "metrics": {
-    "likes": 596,
+    "likes": 614,
     "reposts": 74,
     "replies": 126,
-    "quotes": 15,
+    "quotes": 16,
     "bookmarks": 19,
-    "views": 29910
+    "views": 30457
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797335080,
@@ -1835,11 +1864,11 @@
      "symbol": "USELESS",
      "name": "USELESS COIN",
      "image": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
-     "mcap": 85765776,
-     "liquidity": 2279163.49,
-     "price_usd": 0.08576,
-     "change_h24": 5.66,
-     "volume_h24": 412749.25,
+     "mcap": 85607371,
+     "liquidity": 2272815.52,
+     "price_usd": 0.0856,
+     "change_h24": 5.33,
+     "volume_h24": 427288.55,
      "pair": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
      "dex": "raydium",
      "pair_created_at": 1746886996000,
@@ -1851,10 +1880,10 @@
      "pumping": false,
      "px_at_tweet": 0.08155039486124548,
      "vol_1h_before": 41075,
-     "vol_after": 135258,
-     "hours_after": 2.41,
-     "measured_at": 1797341566,
-     "chg_since_tweet": 5.2
+     "vol_after": 166355,
+     "hours_after": 3.37,
+     "measured_at": 1797344976,
+     "chg_since_tweet": 5.0
     }
    ],
    "first_seen": 1797335533,
@@ -2682,14 +2711,14 @@
    "created_at": "2026-12-15T07:27:59Z",
    "ts": 1797319679,
    "metrics": {
-    "likes": 248,
+    "likes": 252,
     "reposts": 9,
-    "replies": 59,
+    "replies": 60,
     "quotes": 2,
     "bookmarks": 5,
-    "views": 22405
+    "views": 22603
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:31:37+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797319759,
@@ -2760,14 +2789,14 @@
    "created_at": "2026-12-15T06:49:23Z",
    "ts": 1797317363,
    "metrics": {
-    "likes": 7023,
-    "reposts": 685,
-    "replies": 1230,
+    "likes": 7098,
+    "reposts": 690,
+    "replies": 1244,
     "quotes": 131,
-    "bookmarks": 971,
-    "views": 1551791
+    "bookmarks": 985,
+    "views": 1569702
    },
-   "metrics_at": "2026-12-15T14:28:47+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "related",
    "coins": [
     {
@@ -2794,8 +2823,8 @@
      "pre_launch": true,
      "px_at_launch": 2.7249238977317616e-05,
      "vol_after": 23630,
-     "hours_after": 6.72,
-     "measured_at": 1797341410,
+     "hours_after": 7.81,
+     "measured_at": 1797345315,
      "chg_since_launch": -100.0
     }
    ],
@@ -2888,11 +2917,11 @@
      "symbol": "DeepSeek",
      "name": "DeepSeek",
      "image": null,
-     "mcap": 24193206,
-     "liquidity": 811795.65,
-     "price_usd": 0.0242,
-     "change_h24": 96702,
-     "volume_h24": 93218285.71,
+     "mcap": 32830815,
+     "liquidity": 948339.16,
+     "price_usd": 0.03284,
+     "change_h24": 131263,
+     "volume_h24": 94294058.04,
      "pair": "0x4B6Fa1F97c8D2264be2bfeAf3f4e071cB24BFC6b",
      "dex": "pancakeswap",
      "pair_created_at": 1797316079000,
@@ -2908,7 +2937,7 @@
      "vol_after": 92481429,
      "hours_after": 7.91,
      "measured_at": 1797344490,
-     "chg_since_tweet": 96032.4
+     "chg_since_tweet": 130354.1
     }
    ],
    "first_seen": 1797319150,
@@ -2957,11 +2986,11 @@
      "symbol": "DeepSeek",
      "name": "DeepSeek",
      "image": null,
-     "mcap": 24193206,
-     "liquidity": 811795.65,
-     "price_usd": 0.0242,
-     "change_h24": 96702,
-     "volume_h24": 93218285.71,
+     "mcap": 32830815,
+     "liquidity": 948339.16,
+     "price_usd": 0.03284,
+     "change_h24": 131263,
+     "volume_h24": 94294058.04,
      "pair": "0x4B6Fa1F97c8D2264be2bfeAf3f4e071cB24BFC6b",
      "dex": "pancakeswap",
      "pair_created_at": 1797316079000,
@@ -2977,7 +3006,7 @@
      "vol_after": 92686377,
      "hours_after": 7.98,
      "measured_at": 1797344655,
-     "chg_since_tweet": 96032.4
+     "chg_since_tweet": 130354.1
     }
    ],
    "first_seen": 1797319150,
@@ -3056,14 +3085,14 @@
    "created_at": "2026-12-15T06:18:00Z",
    "ts": 1797315480,
    "metrics": {
-    "likes": 5016,
-    "reposts": 258,
-    "replies": 306,
+    "likes": 5062,
+    "reposts": 262,
+    "replies": 307,
     "quotes": 26,
     "bookmarks": 77,
-    "views": 160819
+    "views": 162867
    },
-   "metrics_at": "2026-12-15T14:28:47+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797315722,
@@ -3099,14 +3128,14 @@
    "created_at": "2026-12-15T06:11:54Z",
    "ts": 1797315114,
    "metrics": {
-    "likes": 3758,
+    "likes": 3810,
     "reposts": 95,
     "replies": 168,
     "quotes": 9,
-    "bookmarks": 41,
-    "views": 82225
+    "bookmarks": 43,
+    "views": 83029
    },
-   "metrics_at": "2026-12-15T14:28:47+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797315722,
@@ -3261,14 +3290,14 @@
    "created_at": "2026-12-15T05:58:44Z",
    "ts": 1797314324,
    "metrics": {
-    "likes": 5285,
-    "reposts": 519,
-    "replies": 691,
-    "quotes": 64,
-    "bookmarks": 319,
-    "views": 1480026
+    "likes": 5342,
+    "reposts": 525,
+    "replies": 699,
+    "quotes": 65,
+    "bookmarks": 323,
+    "views": 1491716
    },
-   "metrics_at": "2026-12-15T14:28:47+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797315722,
@@ -3304,14 +3333,14 @@
    "created_at": "2026-12-15T05:52:23Z",
    "ts": 1797313943,
    "metrics": {
-    "likes": 1273,
+    "likes": 1281,
     "reposts": 65,
-    "replies": 155,
+    "replies": 157,
     "quotes": 9,
     "bookmarks": 33,
-    "views": 62174
+    "views": 62609
    },
-   "metrics_at": "2026-12-15T14:28:47+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797315722,
@@ -3341,14 +3370,14 @@
    "created_at": "2026-12-15T05:40:45Z",
    "ts": 1797313245,
    "metrics": {
-    "likes": 850,
+    "likes": 853,
     "reposts": 26,
     "replies": 205,
     "quotes": 17,
     "bookmarks": 16,
-    "views": 84251
+    "views": 84822
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "related",
    "coins": [
     {
@@ -3375,8 +3404,8 @@
      "pre_launch": true,
      "px_at_launch": 5.835075107691963e-06,
      "vol_after": 237225,
-     "hours_after": 7.91,
-     "measured_at": 1797341566,
+     "hours_after": 8.91,
+     "measured_at": 1797345150,
      "chg_since_launch": 1003.8
     }
    ],
@@ -3410,14 +3439,14 @@
    "created_at": "2026-12-15T05:40:14Z",
    "ts": 1797313214,
    "metrics": {
-    "likes": 263,
+    "likes": 264,
     "reposts": 7,
     "replies": 67,
     "quotes": 2,
     "bookmarks": 11,
-    "views": 57740
+    "views": 58094
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797315871,
@@ -3452,9 +3481,9 @@
     "replies": 192,
     "quotes": 13,
     "bookmarks": 15,
-    "views": 125373
+    "views": 126595
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797313191,
@@ -3487,14 +3516,14 @@
    "created_at": "2026-12-15T05:25:16Z",
    "ts": 1797312316,
    "metrics": {
-    "likes": 184,
-    "reposts": 0,
+    "likes": 185,
+    "reposts": 1,
     "replies": 20,
     "quotes": 1,
     "bookmarks": 3,
-    "views": 16475
+    "views": 16596
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:31:37+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797312575,
@@ -3532,9 +3561,9 @@
     "replies": 61,
     "quotes": 0,
     "bookmarks": 18,
-    "views": 14506
+    "views": 14576
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:31:37+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797312891,
@@ -3575,9 +3604,9 @@
     "replies": 87,
     "quotes": 6,
     "bookmarks": 12,
-    "views": 45483
+    "views": 45718
    },
-   "metrics_at": "2026-12-15T14:28:47+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797312575,
@@ -3749,14 +3778,14 @@
    "created_at": "2026-12-15T04:27:43Z",
    "ts": 1797308863,
    "metrics": {
-    "likes": 227,
+    "likes": 229,
     "reposts": 7,
     "replies": 69,
     "quotes": 11,
     "bookmarks": 40,
-    "views": 56502
+    "views": 56739
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797309278,
@@ -3908,14 +3937,14 @@
    "created_at": "2026-12-15T04:25:50Z",
    "ts": 1797308750,
    "metrics": {
-    "likes": 171,
+    "likes": 172,
     "reposts": 8,
     "replies": 70,
     "quotes": 3,
     "bookmarks": 4,
-    "views": 56383
+    "views": 56642
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797309278,
@@ -3948,14 +3977,14 @@
    "created_at": "2026-12-15T04:25:25Z",
    "ts": 1797308725,
    "metrics": {
-    "likes": 305,
+    "likes": 308,
     "reposts": 11,
-    "replies": 35,
+    "replies": 36,
     "quotes": 1,
     "bookmarks": 30,
-    "views": 63634
+    "views": 64197
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:37:30+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797309278,
@@ -4274,14 +4303,14 @@
    "created_at": "2026-12-15T03:45:22Z",
    "ts": 1797306322,
    "metrics": {
-    "likes": 361,
+    "likes": 364,
     "reposts": 23,
-    "replies": 111,
+    "replies": 112,
     "quotes": 7,
     "bookmarks": 8,
-    "views": 36529
+    "views": 36645
    },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
+   "metrics_at": "2026-12-15T14:31:37+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797306551,
@@ -4614,163 +4643,6 @@
     "games",
     "gamescoo",
     "epic"
-   ]
-  },
-  {
-   "id": "2132665418779353123",
-   "url": "https://x.com/toly/status/2132665418779353123",
-   "handle": "toly",
-   "author_name": "toly 🇺🇸",
-   "avatar": "https://pbs.twimg.com/profile_images/2120273337930915840/Vew9h7W3_200x200.jpg",
-   "author_followers": 2668418,
-   "verified": true,
-   "role": "kol",
-   "wallet_id": null,
-   "text": "All i did was not get in the way, ask them about the tps reports, and let em know about the upcoming hard quarter",
-   "is_reply": false,
-   "reply_to": null,
-   "vip": false,
-   "quote": {
-    "handle": "jaredsmev",
-    "text": "Solana is now close to become quantum safe much before bitcoin and ethereum \n\nGood job @toly"
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZi_4tvbkAAzDWB.jpg?name=orig",
-     "alt": ""
-    }
-   ],
-   "created_at": "2026-12-15T02:33:53Z",
-   "ts": 1797302033,
-   "metrics": {
-    "likes": 130,
-    "reposts": 8,
-    "replies": 36,
-    "quotes": 2,
-    "bookmarks": 3,
-    "views": 23016
-   },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
-   "coin_match": "none",
-   "coins": [],
-   "first_seen": 1797303208,
-   "kw": [
-    "ask",
-    "tps",
-    "know",
-    "hard"
-   ]
-  },
-  {
-   "id": "2132664961847423088",
-   "url": "https://x.com/WhiteHouse/status/2132664961847423088",
-   "handle": "WhiteHouse",
-   "author_name": "The White House",
-   "avatar": "https://pbs.twimg.com/profile_images/2062605835256127489/atNMwHxg_200x200.jpg",
-   "author_followers": 5368206,
-   "verified": true,
-   "role": "celebrity",
-   "wallet_id": null,
-   "text": "President Trump and the First Lady Participate in a G20 Banquet Dinner https://x.com/i/broadcasts/2ReqYjXNPREKlJ",
-   "is_reply": false,
-   "reply_to": null,
-   "vip": false,
-   "quote": null,
-   "media": [],
-   "created_at": "2026-12-15T02:32:04Z",
-   "ts": 1797301924,
-   "metrics": {
-    "likes": 2140,
-    "reposts": 485,
-    "replies": 379,
-    "quotes": 29,
-    "bookmarks": 98,
-    "views": 156581
-   },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
-   "coin_match": "none",
-   "coins": [],
-   "first_seen": 1797303208,
-   "kw": [
-    "g20",
-    "g20banquet",
-    "lady",
-    "participate"
-   ]
-  },
-  {
-   "id": "2132664260916359524",
-   "url": "https://x.com/notthreadguy/status/2132664260916359524",
-   "handle": "notthreadguy",
-   "author_name": "threadguy",
-   "avatar": "https://pbs.twimg.com/profile_images/2062220989379825665/ergNEj5z_200x200.jpg",
-   "author_followers": 412156,
-   "verified": true,
-   "role": "kol",
-   "wallet_id": null,
-   "text": "alot of they will absolutely fuck it up by generation 3. at least we’re going to get that far",
-   "is_reply": false,
-   "reply_to": null,
-   "vip": false,
-   "quote": null,
-   "media": [],
-   "created_at": "2026-12-15T02:29:17Z",
-   "ts": 1797301757,
-   "metrics": {
-    "likes": 41,
-    "reposts": 0,
-    "replies": 4,
-    "quotes": 0,
-    "bookmarks": 2,
-    "views": 4444
-   },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
-   "coin_match": "none",
-   "coins": [],
-   "first_seen": 1797303208,
-   "kw": [
-    "alot",
-    "fuck",
-    "least",
-    "far"
-   ]
-  },
-  {
-   "id": "2132664045547438156",
-   "url": "https://x.com/notthreadguy/status/2132664045547438156",
-   "handle": "notthreadguy",
-   "author_name": "threadguy",
-   "avatar": "https://pbs.twimg.com/profile_images/2062220989379825665/ergNEj5z_200x200.jpg",
-   "author_followers": 412156,
-   "verified": true,
-   "role": "kol",
-   "wallet_id": null,
-   "text": "the ai people seem to think xqc, one of the most successful streamers of all time (9 fig nw), is some retarded pet hilariously discovering llms for the first time. your salary is getting cut to fund his partnership",
-   "is_reply": false,
-   "reply_to": null,
-   "vip": false,
-   "quote": null,
-   "media": [],
-   "created_at": "2026-12-15T02:28:26Z",
-   "ts": 1797301706,
-   "metrics": {
-    "likes": 443,
-    "reposts": 14,
-    "replies": 26,
-    "quotes": 2,
-    "bookmarks": 22,
-    "views": 31894
-   },
-   "metrics_at": "2026-12-15T14:25:31+00:00",
-   "coin_match": "none",
-   "coins": [],
-   "first_seen": 1797303208,
-   "kw": [
-    "seem",
-    "xqc",
-    "successful",
-    "fig"
    ]
   },
   {
