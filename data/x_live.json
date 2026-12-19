@@ -1,7 +1,7 @@
 {
  "source": "FxTwitter public API (api.fxtwitter.com) — unofficial X mirror, no key; coins via DexScreener, candles via GeckoTerminal",
- "updated_at": "2026-12-19T00:02:56Z",
- "accounts_read": 52,
+ "updated_at": "2026-12-19T00:06:59Z",
+ "accounts_read": 4,
  "accounts": [
   "orangie",
   "Quanterty",
@@ -134,10 +134,10 @@
      "name": "CITA Lab",
      "image": null,
      "mcap": 38018,
-     "liquidity": 40214.32,
-     "price_usd": 0.0001638,
-     "change_h24": 167,
-     "volume_h24": 44086.37,
+     "liquidity": 0.07,
+     "price_usd": 4.204e-10,
+     "change_h24": -100,
+     "volume_h24": 48800.97,
      "pair": "0x5ac28a973cA6af1B5E832f630Ad7d6c3041D5f90",
      "dex": "pancakeswap",
      "pair_created_at": 1797638027000,
@@ -147,13 +147,13 @@
      "kw": "cita",
      "match": "related",
      "alts": 0,
-     "pumping": true,
+     "pumping": false,
      "pre_launch": true,
      "px_at_launch": 6.141317030129489e-05,
      "vol_after": 43405,
      "hours_after": 0.33,
      "measured_at": 1797638501,
-     "chg_since_launch": 166.7
+     "chg_since_launch": -100.0
     }
    ],
    "first_seen": 1797638351,
@@ -303,14 +303,14 @@
    "created_at": "2026-12-18T23:07:36Z",
    "ts": 1797635256,
    "metrics": {
-    "likes": 429,
+    "likes": 447,
     "reposts": 50,
-    "replies": 111,
+    "replies": 115,
     "quotes": 14,
     "bookmarks": 13,
-    "views": 26878
+    "views": 27776
    },
-   "metrics_at": "2026-12-19T00:02:07+00:00",
+   "metrics_at": "2026-12-19T00:06:09+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797635296,
@@ -397,8 +397,31 @@
     "views": 12664
    },
    "metrics_at": "2026-12-19T00:02:07+00:00",
-   "coin_match": "none",
-   "coins": [],
+   "coin_match": "related",
+   "coins": [
+    {
+     "chain": "solana",
+     "address": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
+     "symbol": "Claude",
+     "name": "Claude the Golden Retriever",
+     "image": null,
+     "mcap": 108745,
+     "liquidity": 20266.83,
+     "price_usd": 0.0001087,
+     "change_h24": 113,
+     "volume_h24": 115820.03,
+     "pair": "6SdBq9wSwdHFS6T5rVDwntZnzCbFNTAr4YnJREz8WVYN",
+     "dex": "pumpswap",
+     "pair_created_at": 1797638411000,
+     "dexscreener": "https://dexscreener.com/solana/6sdbq9wswdhfs6t5rvdwntznzcbfntar4ynjrez8wvyn",
+     "kyvo": true,
+     "rel": "related",
+     "kw": "claude",
+     "match": "related",
+     "alts": 0,
+     "pumping": false
+    }
+   ],
    "first_seen": 1797634983,
    "kw": [
     "claude",
@@ -466,14 +489,14 @@
    "created_at": "2026-12-18T22:56:59Z",
    "ts": 1797634619,
    "metrics": {
-    "likes": 3828,
-    "reposts": 555,
-    "replies": 603,
+    "likes": 3940,
+    "reposts": 570,
+    "replies": 616,
     "quotes": 54,
-    "bookmarks": 125,
-    "views": 557680
+    "bookmarks": 131,
+    "views": 567555
    },
-   "metrics_at": "2026-12-19T00:02:07+00:00",
+   "metrics_at": "2026-12-19T00:06:09+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797634833,
@@ -541,14 +564,14 @@
    "created_at": "2026-12-18T22:35:03Z",
    "ts": 1797633303,
    "metrics": {
-    "likes": 5698,
-    "reposts": 609,
-    "replies": 536,
+    "likes": 5870,
+    "reposts": 624,
+    "replies": 539,
     "quotes": 45,
-    "bookmarks": 217,
-    "views": 3072004
+    "bookmarks": 224,
+    "views": 3206937
    },
-   "metrics_at": "2026-12-19T00:02:07+00:00",
+   "metrics_at": "2026-12-19T00:06:09+00:00",
    "coin_match": "related",
    "coins": [
     {
@@ -575,8 +598,8 @@
      "pre_launch": true,
      "px_at_launch": 2.411120260273491e-05,
      "vol_after": 18965,
-     "hours_after": 1.39,
-     "measured_at": 1797638189,
+     "hours_after": 1.53,
+     "measured_at": 1797638651,
      "chg_since_launch": -95.5
     }
    ],
@@ -884,14 +907,14 @@
    "created_at": "2026-12-18T21:46:20Z",
    "ts": 1797630380,
    "metrics": {
-    "likes": 837,
+    "likes": 849,
     "reposts": 63,
     "replies": 85,
     "quotes": 2,
     "bookmarks": 13,
-    "views": 34349
+    "views": 34648
    },
-   "metrics_at": "2026-12-19T00:02:07+00:00",
+   "metrics_at": "2026-12-19T00:06:09+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797631327,
@@ -924,14 +947,14 @@
    "created_at": "2026-12-18T21:45:22Z",
    "ts": 1797630322,
    "metrics": {
-    "likes": 7732,
-    "reposts": 738,
-    "replies": 964,
-    "quotes": 106,
-    "bookmarks": 420,
-    "views": 1117727
+    "likes": 7856,
+    "reposts": 747,
+    "replies": 979,
+    "quotes": 107,
+    "bookmarks": 426,
+    "views": 1135592
    },
-   "metrics_at": "2026-12-19T00:02:07+00:00",
+   "metrics_at": "2026-12-19T00:06:09+00:00",
    "coin_match": "related",
    "coins": [
     {
@@ -958,8 +981,8 @@
      "pre_launch": true,
      "px_at_launch": 3.9602445744141316e-05,
      "vol_after": 478857,
-     "hours_after": 2.18,
-     "measured_at": 1797638033,
+     "hours_after": 2.36,
+     "measured_at": 1797638651,
      "chg_since_launch": -100.0
     }
    ],
@@ -1031,14 +1054,14 @@
    "created_at": "2026-12-18T21:26:32Z",
    "ts": 1797629192,
    "metrics": {
-    "likes": 2627,
+    "likes": 2655,
     "reposts": 139,
-    "replies": 228,
+    "replies": 230,
     "quotes": 14,
     "bookmarks": 43,
-    "views": 55032
+    "views": 55561
    },
-   "metrics_at": "2026-12-19T00:02:07+00:00",
+   "metrics_at": "2026-12-19T00:06:09+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797631327,
@@ -1117,14 +1140,14 @@
    "created_at": "2026-12-18T21:25:15Z",
    "ts": 1797629115,
    "metrics": {
-    "likes": 1019,
-    "reposts": 47,
+    "likes": 1035,
+    "reposts": 49,
     "replies": 78,
     "quotes": 4,
     "bookmarks": 10,
-    "views": 36103
+    "views": 36349
    },
-   "metrics_at": "2026-12-19T00:02:07+00:00",
+   "metrics_at": "2026-12-19T00:06:09+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797629100,
@@ -1255,11 +1278,11 @@
      "symbol": "ANT",
      "name": "Anthropic, PBC • Robinhood Token",
      "image": null,
-     "mcap": 3431018,
-     "liquidity": 1119191.43,
-     "price_usd": 152.9,
-     "change_h24": 11.7,
-     "volume_h24": 10572973.6,
+     "mcap": 3435308,
+     "liquidity": 1119255.82,
+     "price_usd": 152.96,
+     "change_h24": 11.72,
+     "volume_h24": 10590674.52,
      "pair": "0x75aE79FD767A7cC410AB4EED13f8d3498e878d6A",
      "dex": "uniswap",
      "pair_created_at": 1794932034000,
@@ -2378,11 +2401,11 @@
      "symbol": "ANT",
      "name": "Anthropic, PBC • Robinhood Token",
      "image": null,
-     "mcap": 3431018,
-     "liquidity": 1119191.43,
-     "price_usd": 152.9,
-     "change_h24": 11.7,
-     "volume_h24": 10572973.6,
+     "mcap": 3435308,
+     "liquidity": 1119255.82,
+     "price_usd": 152.96,
+     "change_h24": 11.72,
+     "volume_h24": 10590674.52,
      "pair": "0x75aE79FD767A7cC410AB4EED13f8d3498e878d6A",
      "dex": "uniswap",
      "pair_created_at": 1794932034000,
@@ -2688,14 +2711,14 @@
    "created_at": "2026-12-18T18:35:36Z",
    "ts": 1797618936,
    "metrics": {
-    "likes": 556,
+    "likes": 560,
     "reposts": 54,
     "replies": 75,
     "quotes": 4,
-    "bookmarks": 38,
-    "views": 16957
+    "bookmarks": 39,
+    "views": 17041
    },
-   "metrics_at": "2026-12-19T00:02:07+00:00",
+   "metrics_at": "2026-12-19T00:06:09+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797619466,
@@ -2968,9 +2991,9 @@
     "replies": 22,
     "quotes": 1,
     "bookmarks": 5,
-    "views": 9421
+    "views": 9448
    },
-   "metrics_at": "2026-12-19T00:02:07+00:00",
+   "metrics_at": "2026-12-19T00:06:09+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797618653,
@@ -3812,14 +3835,14 @@
    "created_at": "2026-12-18T17:23:21Z",
    "ts": 1797614601,
    "metrics": {
-    "likes": 12780,
+    "likes": 12824,
     "reposts": 1156,
-    "replies": 1032,
+    "replies": 1034,
     "quotes": 126,
-    "bookmarks": 520,
-    "views": 1889661
+    "bookmarks": 521,
+    "views": 1896863
    },
-   "metrics_at": "2026-12-19T00:02:07+00:00",
+   "metrics_at": "2026-12-19T00:06:09+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797615868,
@@ -4839,11 +4862,11 @@
      "symbol": "USELESS",
      "name": "USELESS COIN",
      "image": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
-     "mcap": 91998729,
-     "liquidity": 2401813.42,
-     "price_usd": 0.09199,
-     "change_h24": -1.29,
-     "volume_h24": 269560.03,
+     "mcap": 91794988,
+     "liquidity": 2398739.47,
+     "price_usd": 0.09179,
+     "change_h24": -1.86,
+     "volume_h24": 268213.53,
      "pair": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
      "dex": "raydium",
      "pair_created_at": 1746886996000,
@@ -4858,7 +4881,7 @@
      "vol_after": 121079,
      "hours_after": 4.74,
      "measured_at": 1797628277,
-     "chg_since_tweet": 1.9
+     "chg_since_tweet": 1.7
     }
    ],
    "first_seen": 1797612348,
@@ -5157,14 +5180,14 @@
    "created_at": "2026-12-18T15:57:04Z",
    "ts": 1797609424,
    "metrics": {
-    "likes": 571,
+    "likes": 572,
     "reposts": 28,
-    "replies": 302,
+    "replies": 303,
     "quotes": 56,
     "bookmarks": 26,
-    "views": 58426
+    "views": 58539
    },
-   "metrics_at": "2026-12-19T00:02:07+00:00",
+   "metrics_at": "2026-12-19T00:06:09+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797609660,
@@ -6432,49 +6455,6 @@
     "canada",
     "india",
     "invest"
-   ]
-  },
-  {
-   "id": "2133895625200517210",
-   "url": "https://x.com/binance/status/2133895625200517210",
-   "handle": "binance",
-   "author_name": "Binance",
-   "avatar": "https://pbs.twimg.com/profile_images/1940131561103347712/f5y2qENu_200x200.jpg",
-   "author_followers": 16013253,
-   "verified": true,
-   "role": "project",
-   "wallet_id": null,
-   "text": "When was the last time you checked your account security?\n\n🔑 Enable passkeys or security keys\n🛡️ Set an anti-phishing code\n🔒 Whitelist withdrawal addresses\n📱 Review connected devices\n\nAnd remember: never share your passwords or 2FA codes.\nMake security a habit.",
-   "is_reply": false,
-   "reply_to": null,
-   "vip": false,
-   "quote": null,
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZ0ewguXIAAFHYd.jpg?name=orig",
-     "alt": ""
-    }
-   ],
-   "created_at": "2026-12-18T12:02:17Z",
-   "ts": 1797595337,
-   "metrics": {
-    "likes": 240,
-    "reposts": 30,
-    "replies": 68,
-    "quotes": 4,
-    "bookmarks": 14,
-    "views": 158007
-   },
-   "metrics_at": "2026-12-19T00:02:07+00:00",
-   "coin_match": "none",
-   "coins": [],
-   "first_seen": 1797596141,
-   "kw": [
-    "enable",
-    "set",
-    "whitelist",
-    "review"
    ]
   },
   {
