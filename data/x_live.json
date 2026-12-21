@@ -1,7 +1,7 @@
 {
  "source": "FxTwitter public API (api.fxtwitter.com) — unofficial X mirror, no key; coins via DexScreener, candles via GeckoTerminal",
- "updated_at": "2026-12-21T08:01:32Z",
- "accounts_read": 50,
+ "updated_at": "2026-12-21T08:18:36Z",
+ "accounts_read": 52,
  "accounts": [
   "orangie",
   "Quanterty",
@@ -59,6 +59,46 @@
  "keep_hours": 12,
  "tweets": [
   {
+   "id": "2134922668160045348",
+   "url": "https://x.com/VitalikButerin/status/2134922668160045348",
+   "handle": "VitalikButerin",
+   "author_name": "vitalik.eth",
+   "avatar": "https://pbs.twimg.com/profile_images/2042521108067352576/3rv2_9m1_200x200.jpg",
+   "author_followers": 7885799,
+   "verified": true,
+   "role": "celebrity",
+   "wallet_id": null,
+   "text": "Glad to see people continuing to push forward governance mechanism design!\n\nI expect this is one of the fields that will become only more important as AI rapidly becomes a more serious issue.",
+   "is_reply": false,
+   "reply_to": null,
+   "vip": false,
+   "quote": {
+    "handle": "Kleros_io",
+    "text": "The Kleros Cooperative held its general assembly on 16 December. The results:\n\n→ President: Federico Ast, for a one-year term\n→ Supervisory Committee: Facundo Trotz, Vincent Dangel, Juan Ramiro Garza and T. M. R. (Green)\n→ Departments: half of the treasury, split equally between "
+   },
+   "media": [],
+   "created_at": "2026-12-21T08:03:23Z",
+   "ts": 1797840203,
+   "metrics": {
+    "likes": 168,
+    "reposts": 21,
+    "replies": 52,
+    "quotes": 1,
+    "bookmarks": 7,
+    "views": 35444
+   },
+   "metrics_at": "2026-12-21T08:17:50+00:00",
+   "coin_match": "none",
+   "coins": [],
+   "first_seen": 1797840890,
+   "kw": [
+    "federico",
+    "ast",
+    "kleros",
+    "cooperative"
+   ]
+  },
+  {
    "id": "2134921816846020849",
    "url": "https://x.com/binance/status/2134921816846020849",
    "handle": "binance",
@@ -83,14 +123,14 @@
    "created_at": "2026-12-21T08:00:00Z",
    "ts": 1797840000,
    "metrics": {
-    "likes": 27,
-    "reposts": 2,
-    "replies": 3,
-    "quotes": 0,
-    "bookmarks": 0,
-    "views": 45708
+    "likes": 126,
+    "reposts": 17,
+    "replies": 46,
+    "quotes": 11,
+    "bookmarks": 2,
+    "views": 73034
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797840017,
@@ -124,14 +164,14 @@
    "created_at": "2026-12-21T07:46:59Z",
    "ts": 1797839219,
    "metrics": {
-    "likes": 363,
-    "reposts": 25,
-    "replies": 90,
-    "quotes": 13,
-    "bookmarks": 10,
-    "views": 29318
+    "likes": 591,
+    "reposts": 38,
+    "replies": 136,
+    "quotes": 15,
+    "bookmarks": 17,
+    "views": 40474
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797839267,
@@ -162,14 +202,14 @@
    "created_at": "2026-12-21T07:46:51Z",
    "ts": 1797839211,
    "metrics": {
-    "likes": 120,
-    "reposts": 11,
-    "replies": 49,
-    "quotes": 5,
-    "bookmarks": 3,
-    "views": 12803
+    "likes": 179,
+    "reposts": 24,
+    "replies": 74,
+    "quotes": 7,
+    "bookmarks": 5,
+    "views": 16739
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "named",
    "coins": [
     {
@@ -178,11 +218,11 @@
      "symbol": "USELESS",
      "name": "USELESS COIN",
      "image": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
-     "mcap": 123998645,
-     "liquidity": 2831133.98,
-     "price_usd": 0.1239,
-     "change_h24": 6.02,
-     "volume_h24": 1540773.61,
+     "mcap": 124359808,
+     "liquidity": 2830462.1,
+     "price_usd": 0.1243,
+     "change_h24": 6.64,
+     "volume_h24": 1530813.68,
      "pair": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
      "dex": "raydium",
      "pair_created_at": 1746886996000,
@@ -191,7 +231,13 @@
      "match": "contract",
      "rel": "named",
      "mention": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
-     "pumping": false
+     "pumping": false,
+     "px_at_tweet": 0.1256513977061712,
+     "vol_1h_before": 31740,
+     "vol_after": 40442,
+     "hours_after": 0.46,
+     "measured_at": 1797840715,
+     "chg_since_tweet": -1.1
     }
    ],
    "first_seen": 1797840017,
@@ -219,14 +265,14 @@
    "created_at": "2026-12-21T07:37:17Z",
    "ts": 1797838637,
    "metrics": {
-    "likes": 1227,
-    "reposts": 176,
-    "replies": 315,
-    "quotes": 32,
-    "bookmarks": 68,
-    "views": 391004
+    "likes": 1668,
+    "reposts": 230,
+    "replies": 386,
+    "quotes": 38,
+    "bookmarks": 103,
+    "views": 438306
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797838701,
@@ -262,16 +308,45 @@
    "created_at": "2026-12-21T07:36:31Z",
    "ts": 1797838591,
    "metrics": {
-    "likes": 1928,
-    "reposts": 85,
-    "replies": 324,
-    "quotes": 33,
-    "bookmarks": 38,
-    "views": 47547
+    "likes": 4752,
+    "reposts": 182,
+    "replies": 514,
+    "quotes": 54,
+    "bookmarks": 97,
+    "views": 95701
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
-   "coin_match": "none",
-   "coins": [],
+   "metrics_at": "2026-12-21T08:17:50+00:00",
+   "coin_match": "related",
+   "coins": [
+    {
+     "chain": "solana",
+     "address": "4PKACxrQ8nvMgZoPBenr9knSB2dVEzmtpxcaBrhxmFQk",
+     "symbol": "Timothée",
+     "name": "Lisan AI-Gaib",
+     "image": null,
+     "mcap": 46214.91,
+     "liquidity": null,
+     "price_usd": 4.621e-05,
+     "change_h24": 556,
+     "volume_h24": 2984.62,
+     "pair": "CMbzFpgSUBqQ7ofxGgmNpCbbRAgiSdKfYZECvLa1FekA",
+     "dex": "meteora",
+     "pair_created_at": 1797840196000,
+     "dexscreener": "https://dexscreener.com/solana/cmbzfpgsubqq7ofxggmnpcbbragisdkfyzecvla1feka",
+     "kyvo": true,
+     "rel": "related",
+     "kw": "timoth",
+     "match": "related",
+     "alts": 2,
+     "pumping": false,
+     "pre_launch": true,
+     "px_at_launch": 4.734258787149379e-05,
+     "vol_after": 13622,
+     "hours_after": 0.7,
+     "measured_at": 1797841040,
+     "chg_since_launch": -2.4
+    }
+   ],
    "first_seen": 1797838701,
    "kw": [
     "westernlensman",
@@ -305,14 +380,14 @@
    "created_at": "2026-12-21T07:26:48Z",
    "ts": 1797838008,
    "metrics": {
-    "likes": 921,
-    "reposts": 69,
-    "replies": 137,
-    "quotes": 8,
-    "bookmarks": 17,
-    "views": 19106
+    "likes": 1505,
+    "reposts": 87,
+    "replies": 151,
+    "quotes": 9,
+    "bookmarks": 21,
+    "views": 24643
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797838240,
@@ -348,14 +423,14 @@
    "created_at": "2026-12-21T07:15:30Z",
    "ts": 1797837330,
    "metrics": {
-    "likes": 747,
-    "reposts": 60,
-    "replies": 155,
+    "likes": 892,
+    "reposts": 72,
+    "replies": 173,
     "quotes": 10,
-    "bookmarks": 24,
-    "views": 39337
+    "bookmarks": 28,
+    "views": 43206
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797838240,
@@ -388,14 +463,14 @@
    "created_at": "2026-12-21T07:09:53Z",
    "ts": 1797836993,
    "metrics": {
-    "likes": 45,
-    "reposts": 7,
+    "likes": 51,
+    "reposts": 8,
     "replies": 27,
-    "quotes": 3,
-    "bookmarks": 3,
-    "views": 15148
+    "quotes": 5,
+    "bookmarks": 4,
+    "views": 16067
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "related",
    "coins": [
     {
@@ -404,11 +479,11 @@
      "symbol": "BSC",
      "name": "Binance Sheep Coin",
      "image": null,
-     "mcap": 46948,
-     "liquidity": 16876.44,
-     "price_usd": 4.694e-05,
-     "change_h24": 23.28,
-     "volume_h24": 222031.46,
+     "mcap": 2009,
+     "liquidity": 3580.78,
+     "price_usd": 2.009e-06,
+     "change_h24": -94.72,
+     "volume_h24": 337981.09,
      "pair": "0xB622105e00EE43700f79F01D64827686F0F18882",
      "dex": "pancakeswap",
      "pair_created_at": 1797839012000,
@@ -423,8 +498,8 @@
      "vol_after": 137784,
      "hours_after": 0.71,
      "measured_at": 1797839417,
-     "chg_since_launch": 26.8,
-     "pumping": true
+     "chg_since_launch": -94.6,
+     "pumping": false
     }
    ],
    "first_seen": 1797838240,
@@ -460,14 +535,14 @@
    "created_at": "2026-12-21T07:03:45Z",
    "ts": 1797836625,
    "metrics": {
-    "likes": 930,
-    "reposts": 64,
-    "replies": 111,
+    "likes": 1035,
+    "reposts": 66,
+    "replies": 113,
     "quotes": 7,
-    "bookmarks": 16,
-    "views": 39404
+    "bookmarks": 21,
+    "views": 41793
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797838240,
@@ -500,14 +575,14 @@
    "created_at": "2026-12-21T07:01:42Z",
    "ts": 1797836502,
    "metrics": {
-    "likes": 3267,
-    "reposts": 405,
-    "replies": 658,
-    "quotes": 62,
-    "bookmarks": 189,
-    "views": 602771
+    "likes": 4048,
+    "reposts": 476,
+    "replies": 720,
+    "quotes": 66,
+    "bookmarks": 246,
+    "views": 655817
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797838240,
@@ -539,14 +614,14 @@
    "created_at": "2026-12-21T06:22:11Z",
    "ts": 1797834131,
    "metrics": {
-    "likes": 53,
+    "likes": 55,
     "reposts": 4,
     "replies": 44,
-    "quotes": 1,
+    "quotes": 2,
     "bookmarks": 3,
-    "views": 26398
+    "views": 27543
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797835438,
@@ -585,14 +660,14 @@
    "created_at": "2026-12-21T06:17:36Z",
    "ts": 1797833856,
    "metrics": {
-    "likes": 382,
-    "reposts": 46,
-    "replies": 95,
-    "quotes": 16,
-    "bookmarks": 17,
-    "views": 40356
+    "likes": 421,
+    "reposts": 51,
+    "replies": 103,
+    "quotes": 18,
+    "bookmarks": 20,
+    "views": 42787
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797835438,
@@ -628,14 +703,14 @@
    "created_at": "2026-12-21T06:16:49Z",
    "ts": 1797833809,
    "metrics": {
-    "likes": 71,
+    "likes": 74,
     "reposts": 4,
-    "replies": 23,
+    "replies": 24,
     "quotes": 1,
     "bookmarks": 5,
-    "views": 8936
+    "views": 9742
    },
-   "metrics_at": "2026-12-21T07:49:49+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797835588,
@@ -671,14 +746,14 @@
    "created_at": "2026-12-21T06:00:02Z",
    "ts": 1797832802,
    "metrics": {
-    "likes": 224,
+    "likes": 236,
     "reposts": 25,
-    "replies": 88,
+    "replies": 90,
     "quotes": 2,
     "bookmarks": 4,
-    "views": 101656
+    "views": 105466
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797832811,
@@ -706,14 +781,14 @@
    "created_at": "2026-12-21T05:12:14Z",
    "ts": 1797829934,
    "metrics": {
-    "likes": 150,
+    "likes": 152,
     "reposts": 3,
     "replies": 87,
     "quotes": 3,
     "bookmarks": 1,
-    "views": 18969
+    "views": 19716
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797832014,
@@ -748,14 +823,14 @@
    "created_at": "2026-12-21T05:11:11Z",
    "ts": 1797829871,
    "metrics": {
-    "likes": 1655,
-    "reposts": 288,
-    "replies": 158,
-    "quotes": 25,
-    "bookmarks": 97,
-    "views": 93609
+    "likes": 1758,
+    "reposts": 301,
+    "replies": 166,
+    "quotes": 27,
+    "bookmarks": 104,
+    "views": 111260
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797832014,
@@ -785,14 +860,14 @@
    "created_at": "2026-12-21T05:11:02Z",
    "ts": 1797829862,
    "metrics": {
-    "likes": 129,
+    "likes": 135,
     "reposts": 5,
     "replies": 31,
     "quotes": 1,
     "bookmarks": 8,
-    "views": 15008
+    "views": 15535
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797832014,
@@ -843,14 +918,14 @@
    "created_at": "2026-12-21T05:08:36Z",
    "ts": 1797829716,
    "metrics": {
-    "likes": 745,
-    "reposts": 43,
+    "likes": 783,
+    "reposts": 45,
     "replies": 10,
     "quotes": 2,
-    "bookmarks": 83,
-    "views": 21185
+    "bookmarks": 87,
+    "views": 22189
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797832014,
@@ -880,14 +955,14 @@
    "created_at": "2026-12-21T04:55:12Z",
    "ts": 1797828912,
    "metrics": {
-    "likes": 48,
+    "likes": 50,
     "reposts": 9,
     "replies": 4,
     "quotes": 0,
     "bookmarks": 3,
-    "views": 29833
+    "views": 31207
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797829260,
@@ -914,14 +989,14 @@
    "created_at": "2026-12-21T04:52:12Z",
    "ts": 1797828732,
    "metrics": {
-    "likes": 1557,
-    "reposts": 132,
-    "replies": 224,
-    "quotes": 64,
-    "bookmarks": 131,
-    "views": 234630
+    "likes": 1627,
+    "reposts": 135,
+    "replies": 231,
+    "quotes": 66,
+    "bookmarks": 136,
+    "views": 244116
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797829260,
@@ -962,14 +1037,14 @@
    "created_at": "2026-12-21T03:58:14Z",
    "ts": 1797825494,
    "metrics": {
-    "likes": 1478,
-    "reposts": 42,
+    "likes": 1541,
+    "reposts": 44,
     "replies": 10,
     "quotes": 3,
-    "bookmarks": 151,
-    "views": 68675
+    "bookmarks": 165,
+    "views": 72721
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797825740,
@@ -999,14 +1074,14 @@
    "created_at": "2026-12-21T03:51:17Z",
    "ts": 1797825077,
    "metrics": {
-    "likes": 677,
-    "reposts": 89,
-    "replies": 150,
+    "likes": 694,
+    "reposts": 91,
+    "replies": 153,
     "quotes": 14,
-    "bookmarks": 24,
-    "views": 26896
+    "bookmarks": 25,
+    "views": 27405
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797825740,
@@ -1038,14 +1113,14 @@
    "created_at": "2026-12-21T03:34:25Z",
    "ts": 1797824065,
    "metrics": {
-    "likes": 204,
+    "likes": 209,
     "reposts": 1,
-    "replies": 33,
+    "replies": 34,
     "quotes": 0,
     "bookmarks": 47,
-    "views": 34758
+    "views": 35928
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797825740,
@@ -1086,9 +1161,9 @@
     "replies": 6,
     "quotes": 0,
     "bookmarks": 0,
-    "views": 1443
+    "views": 1495
    },
-   "metrics_at": "2026-12-21T07:49:49+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797822599,
@@ -1124,14 +1199,14 @@
    "created_at": "2026-12-21T02:40:22Z",
    "ts": 1797820822,
    "metrics": {
-    "likes": 1896,
-    "reposts": 467,
-    "replies": 213,
+    "likes": 1915,
+    "reposts": 472,
+    "replies": 215,
     "quotes": 41,
-    "bookmarks": 139,
-    "views": 116449
+    "bookmarks": 141,
+    "views": 117497
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797822911,
@@ -1164,14 +1239,14 @@
    "created_at": "2026-12-21T02:22:16Z",
    "ts": 1797819736,
    "metrics": {
-    "likes": 247,
+    "likes": 249,
     "reposts": 47,
     "replies": 3,
     "quotes": 16,
-    "bookmarks": 15,
-    "views": 33899
+    "bookmarks": 16,
+    "views": 35067
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "named",
    "coins": [
     {
@@ -1180,11 +1255,11 @@
      "symbol": "SOLC",
      "name": "Solana Classic",
      "image": "https://cdn.dexscreener.com/cms/images/4l62n_He5h0f69AN?width=800&height=800&quality=95&format=auto",
-     "mcap": 463901,
-     "liquidity": 47394.6,
-     "price_usd": 0.0004639,
-     "change_h24": 1738,
-     "volume_h24": 1402068.62,
+     "mcap": 465249,
+     "liquidity": 47289.95,
+     "price_usd": 0.0004652,
+     "change_h24": 1743,
+     "volume_h24": 1414778.65,
      "pair": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
      "dex": "pumpswap",
      "pair_created_at": 1797812908000,
@@ -1198,7 +1273,7 @@
      "vol_after": 1611974,
      "hours_after": 5.15,
      "measured_at": 1797838240,
-     "chg_since_tweet": 262.1,
+     "chg_since_tweet": 263.1,
      "pumping": true
     }
    ],
@@ -1224,14 +1299,14 @@
    "created_at": "2026-12-21T02:13:36Z",
    "ts": 1797819216,
    "metrics": {
-    "likes": 766,
+    "likes": 780,
     "reposts": 48,
-    "replies": 372,
+    "replies": 376,
     "quotes": 16,
     "bookmarks": 8,
-    "views": 64848
+    "views": 66181
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797819361,
@@ -1265,14 +1340,14 @@
    "created_at": "2026-12-21T02:02:40Z",
    "ts": 1797818560,
    "metrics": {
-    "likes": 2925,
-    "reposts": 130,
+    "likes": 2984,
+    "reposts": 134,
     "replies": 27,
     "quotes": 6,
-    "bookmarks": 880,
-    "views": 91332
+    "bookmarks": 900,
+    "views": 93489
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797819361,
@@ -1302,14 +1377,14 @@
    "created_at": "2026-12-21T01:57:28Z",
    "ts": 1797818248,
    "metrics": {
-    "likes": 17,
+    "likes": 18,
     "reposts": 3,
     "replies": 14,
     "quotes": 0,
     "bookmarks": 0,
-    "views": 12907
+    "views": 13114
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797819361,
@@ -1345,14 +1420,14 @@
    "created_at": "2026-12-21T01:55:10Z",
    "ts": 1797818110,
    "metrics": {
-    "likes": 228,
-    "reposts": 26,
+    "likes": 238,
+    "reposts": 28,
     "replies": 65,
     "quotes": 2,
-    "bookmarks": 6,
-    "views": 47918
+    "bookmarks": 7,
+    "views": 49051
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797819361,
@@ -1385,14 +1460,14 @@
    "created_at": "2026-12-21T01:26:36Z",
    "ts": 1797816396,
    "metrics": {
-    "likes": 84,
+    "likes": 87,
     "reposts": 4,
     "replies": 0,
     "quotes": 0,
     "bookmarks": 25,
-    "views": 36558
+    "views": 37808
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797816627,
@@ -1430,9 +1505,9 @@
     "replies": 2,
     "quotes": 0,
     "bookmarks": 3,
-    "views": 22831
+    "views": 23251
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797816627,
@@ -1468,14 +1543,14 @@
    "created_at": "2026-12-21T01:17:38Z",
    "ts": 1797815858,
    "metrics": {
-    "likes": 8230,
-    "reposts": 303,
-    "replies": 360,
+    "likes": 8332,
+    "reposts": 305,
+    "replies": 361,
     "quotes": 11,
-    "bookmarks": 74,
-    "views": 126819
+    "bookmarks": 76,
+    "views": 128197
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797816116,
@@ -1508,14 +1583,14 @@
    "created_at": "2026-12-21T01:06:46Z",
    "ts": 1797815206,
    "metrics": {
-    "likes": 6302,
-    "reposts": 551,
-    "replies": 1020,
+    "likes": 6384,
+    "reposts": 558,
+    "replies": 1027,
     "quotes": 104,
-    "bookmarks": 541,
-    "views": 1743682
+    "bookmarks": 548,
+    "views": 1762361
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797816116,
@@ -1556,14 +1631,14 @@
    "created_at": "2026-12-21T00:51:37Z",
    "ts": 1797814297,
    "metrics": {
-    "likes": 2813,
-    "reposts": 476,
-    "replies": 338,
-    "quotes": 263,
-    "bookmarks": 334,
-    "views": 328498
+    "likes": 2858,
+    "reposts": 485,
+    "replies": 341,
+    "quotes": 268,
+    "bookmarks": 341,
+    "views": 333680
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797816627,
@@ -1593,14 +1668,14 @@
    "created_at": "2026-12-21T00:36:30Z",
    "ts": 1797813390,
    "metrics": {
-    "likes": 672,
+    "likes": 682,
     "reposts": 26,
-    "replies": 200,
+    "replies": 201,
     "quotes": 15,
     "bookmarks": 10,
-    "views": 63595
+    "views": 64654
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797816627,
@@ -1628,14 +1703,14 @@
    "created_at": "2026-12-21T00:30:01Z",
    "ts": 1797813001,
    "metrics": {
-    "likes": 270,
+    "likes": 275,
     "reposts": 10,
     "replies": 56,
     "quotes": 1,
     "bookmarks": 7,
-    "views": 47902
+    "views": 48515
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797813018,
@@ -1665,14 +1740,14 @@
    "created_at": "2026-12-21T00:28:38Z",
    "ts": 1797812918,
    "metrics": {
-    "likes": 100,
-    "reposts": 12,
+    "likes": 103,
+    "reposts": 13,
     "replies": 71,
     "quotes": 3,
-    "bookmarks": 9,
-    "views": 5772
+    "bookmarks": 10,
+    "views": 5828
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797813018,
@@ -1707,9 +1782,9 @@
     "replies": 25,
     "quotes": 1,
     "bookmarks": 0,
-    "views": 5827
+    "views": 5898
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797813018,
@@ -1745,14 +1820,14 @@
    "created_at": "2026-12-21T00:13:11Z",
    "ts": 1797811991,
    "metrics": {
-    "likes": 2262,
+    "likes": 2278,
     "reposts": 124,
     "replies": 276,
     "quotes": 11,
-    "bookmarks": 50,
-    "views": 73373
+    "bookmarks": 51,
+    "views": 74037
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797813018,
@@ -1788,14 +1863,14 @@
    "created_at": "2026-12-21T00:06:19Z",
    "ts": 1797811579,
    "metrics": {
-    "likes": 3307,
+    "likes": 3324,
     "reposts": 202,
     "replies": 605,
     "quotes": 127,
     "bookmarks": 145,
-    "views": 261519
+    "views": 264878
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797813018,
@@ -1831,14 +1906,14 @@
    "created_at": "2026-12-21T00:05:34Z",
    "ts": 1797811534,
    "metrics": {
-    "likes": 905,
+    "likes": 909,
     "reposts": 59,
     "replies": 134,
     "quotes": 2,
     "bookmarks": 14,
-    "views": 60856
+    "views": 61363
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797813018,
@@ -1874,14 +1949,14 @@
    "created_at": "2026-12-21T00:05:25Z",
    "ts": 1797811525,
    "metrics": {
-    "likes": 173,
-    "reposts": 22,
+    "likes": 177,
+    "reposts": 23,
     "replies": 11,
     "quotes": 0,
     "bookmarks": 4,
-    "views": 32680
+    "views": 32808
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797813018,
@@ -1914,14 +1989,14 @@
    "created_at": "2026-12-21T00:05:24Z",
    "ts": 1797811524,
    "metrics": {
-    "likes": 230,
-    "reposts": 39,
+    "likes": 234,
+    "reposts": 40,
     "replies": 11,
     "quotes": 1,
     "bookmarks": 3,
-    "views": 31964
+    "views": 32085
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797813018,
@@ -1954,14 +2029,14 @@
    "created_at": "2026-12-21T00:05:15Z",
    "ts": 1797811515,
    "metrics": {
-    "likes": 2980,
-    "reposts": 727,
-    "replies": 709,
+    "likes": 2999,
+    "reposts": 731,
+    "replies": 713,
     "quotes": 52,
-    "bookmarks": 77,
-    "views": 154869
+    "bookmarks": 78,
+    "views": 155703
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797813018,
@@ -2040,14 +2115,14 @@
    "created_at": "2026-12-21T00:00:05Z",
    "ts": 1797811205,
    "metrics": {
-    "likes": 95,
+    "likes": 97,
     "reposts": 6,
     "replies": 39,
     "quotes": 2,
     "bookmarks": 4,
-    "views": 21338
+    "views": 21588
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797813018,
@@ -2077,14 +2152,14 @@
    "created_at": "2026-12-20T23:59:52Z",
    "ts": 1797811192,
    "metrics": {
-    "likes": 11482,
-    "reposts": 1101,
-    "replies": 2361,
-    "quotes": 971,
-    "bookmarks": 1649,
-    "views": 1390160
+    "likes": 11707,
+    "reposts": 1122,
+    "replies": 2405,
+    "quotes": 998,
+    "bookmarks": 1692,
+    "views": 1436023
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797813018,
@@ -2120,14 +2195,14 @@
    "created_at": "2026-12-20T23:49:51Z",
    "ts": 1797810591,
    "metrics": {
-    "likes": 3461,
-    "reposts": 474,
-    "replies": 257,
+    "likes": 3487,
+    "reposts": 475,
+    "replies": 258,
     "quotes": 22,
     "bookmarks": 69,
-    "views": 40465
+    "views": 40803
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797813018,
@@ -2162,9 +2237,9 @@
     "replies": 93,
     "quotes": 0,
     "bookmarks": 12,
-    "views": 17719
+    "views": 17839
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "related",
    "coins": [
     {
@@ -2234,9 +2309,9 @@
     "replies": 9,
     "quotes": 0,
     "bookmarks": 0,
-    "views": 1588
+    "views": 1599
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797810340,
@@ -2266,14 +2341,14 @@
    "created_at": "2026-12-20T23:41:55Z",
    "ts": 1797810115,
    "metrics": {
-    "likes": 108,
+    "likes": 110,
     "reposts": 7,
     "replies": 21,
     "quotes": 2,
     "bookmarks": 11,
-    "views": 78557
+    "views": 79551
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797810340,
@@ -2300,14 +2375,14 @@
    "created_at": "2026-12-20T23:40:09Z",
    "ts": 1797810009,
    "metrics": {
-    "likes": 9629,
-    "reposts": 917,
-    "replies": 703,
-    "quotes": 502,
-    "bookmarks": 1377,
-    "views": 761587
+    "likes": 9726,
+    "reposts": 924,
+    "replies": 706,
+    "quotes": 509,
+    "bookmarks": 1391,
+    "views": 770693
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797810340,
@@ -2337,14 +2412,14 @@
    "created_at": "2026-12-20T23:13:35Z",
    "ts": 1797808415,
    "metrics": {
-    "likes": 602,
-    "reposts": 65,
-    "replies": 368,
+    "likes": 607,
+    "reposts": 67,
+    "replies": 370,
     "quotes": 42,
     "bookmarks": 52,
-    "views": 75853
+    "views": 76908
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797809513,
@@ -2382,9 +2457,9 @@
     "replies": 12,
     "quotes": 0,
     "bookmarks": 1,
-    "views": 4960
+    "views": 5027
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797809513,
@@ -2419,9 +2494,9 @@
     "replies": 21,
     "quotes": 1,
     "bookmarks": 1,
-    "views": 12454
+    "views": 12555
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797809513,
@@ -2451,14 +2526,14 @@
    "created_at": "2026-12-20T23:08:43Z",
    "ts": 1797808123,
    "metrics": {
-    "likes": 52,
+    "likes": 53,
     "reposts": 2,
     "replies": 10,
     "quotes": 1,
     "bookmarks": 6,
-    "views": 5008
+    "views": 5061
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797809513,
@@ -2487,14 +2562,14 @@
    "created_at": "2026-12-20T23:05:36Z",
    "ts": 1797807936,
    "metrics": {
-    "likes": 302,
+    "likes": 310,
     "reposts": 10,
     "replies": 32,
     "quotes": 3,
     "bookmarks": 32,
-    "views": 26869
+    "views": 27098
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797809513,
@@ -2529,9 +2604,9 @@
     "replies": 22,
     "quotes": 0,
     "bookmarks": 10,
-    "views": 23377
+    "views": 23522
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797807369,
@@ -2564,14 +2639,14 @@
    "created_at": "2026-12-20T22:43:32Z",
    "ts": 1797806612,
    "metrics": {
-    "likes": 399,
+    "likes": 402,
     "reposts": 4,
     "replies": 50,
     "quotes": 3,
-    "bookmarks": 16,
-    "views": 65841
+    "bookmarks": 17,
+    "views": 66868
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797806668,
@@ -2601,14 +2676,14 @@
    "created_at": "2026-12-20T22:31:02Z",
    "ts": 1797805862,
    "metrics": {
-    "likes": 7938,
-    "reposts": 1753,
-    "replies": 495,
-    "quotes": 58,
-    "bookmarks": 304,
-    "views": 423832
+    "likes": 7980,
+    "reposts": 1766,
+    "replies": 498,
+    "quotes": 59,
+    "bookmarks": 307,
+    "views": 427227
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797806668,
@@ -2638,14 +2713,14 @@
    "created_at": "2026-12-20T22:31:01Z",
    "ts": 1797805861,
    "metrics": {
-    "likes": 30381,
-    "reposts": 6253,
-    "replies": 3790,
+    "likes": 30658,
+    "reposts": 6304,
+    "replies": 3829,
     "quotes": 518,
-    "bookmarks": 1782,
-    "views": 2559498
+    "bookmarks": 1803,
+    "views": 2588943
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797806668,
@@ -2681,14 +2756,14 @@
    "created_at": "2026-12-20T22:26:46Z",
    "ts": 1797805606,
    "metrics": {
-    "likes": 10771,
-    "reposts": 302,
-    "replies": 1854,
-    "quotes": 158,
-    "bookmarks": 1280,
-    "views": 2412942
+    "likes": 10942,
+    "reposts": 310,
+    "replies": 1875,
+    "quotes": 165,
+    "bookmarks": 1297,
+    "views": 2454312
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797806668,
@@ -2718,14 +2793,14 @@
    "created_at": "2026-12-20T22:26:12Z",
    "ts": 1797805572,
    "metrics": {
-    "likes": 262,
-    "reposts": 53,
+    "likes": 266,
+    "reposts": 54,
     "replies": 27,
     "quotes": 3,
     "bookmarks": 20,
-    "views": 427687
+    "views": 433565
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797806668,
@@ -2761,9 +2836,9 @@
     "replies": 1,
     "quotes": 3,
     "bookmarks": 3,
-    "views": 22033
+    "views": 22158
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797806668,
@@ -2796,14 +2871,14 @@
    "created_at": "2026-12-20T22:12:31Z",
    "ts": 1797804751,
    "metrics": {
-    "likes": 209,
+    "likes": 210,
     "reposts": 0,
-    "replies": 43,
+    "replies": 44,
     "quotes": 0,
     "bookmarks": 9,
-    "views": 28361
+    "views": 28558
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797806818,
@@ -2838,9 +2913,9 @@
     "replies": 5,
     "quotes": 1,
     "bookmarks": 0,
-    "views": 1970
+    "views": 1982
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797806668,
@@ -2873,14 +2948,14 @@
    "created_at": "2026-12-20T22:04:37Z",
    "ts": 1797804277,
    "metrics": {
-    "likes": 110,
+    "likes": 111,
     "reposts": 3,
-    "replies": 22,
+    "replies": 23,
     "quotes": 1,
     "bookmarks": 3,
-    "views": 13461
+    "views": 13532
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797806668,
@@ -2910,14 +2985,14 @@
    "created_at": "2026-12-20T22:03:31Z",
    "ts": 1797804211,
    "metrics": {
-    "likes": 294,
+    "likes": 298,
     "reposts": 8,
     "replies": 24,
     "quotes": 4,
     "bookmarks": 13,
-    "views": 32235
+    "views": 32503
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797806818,
@@ -2947,14 +3022,14 @@
    "created_at": "2026-12-20T21:53:56Z",
    "ts": 1797803636,
    "metrics": {
-    "likes": 111,
+    "likes": 112,
     "reposts": 3,
     "replies": 21,
     "quotes": 0,
     "bookmarks": 12,
-    "views": 21075
+    "views": 21188
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797803616,
@@ -2987,14 +3062,14 @@
    "created_at": "2026-12-20T21:51:08Z",
    "ts": 1797803468,
    "metrics": {
-    "likes": 187,
+    "likes": 191,
     "reposts": 7,
     "replies": 35,
     "quotes": 1,
     "bookmarks": 3,
-    "views": 18797
+    "views": 18903
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797803436,
@@ -3110,9 +3185,9 @@
     "replies": 4,
     "quotes": 0,
     "bookmarks": 0,
-    "views": 4515
+    "views": 4573
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797803136,
@@ -3148,14 +3223,14 @@
    "created_at": "2026-12-20T21:23:42Z",
    "ts": 1797801822,
    "metrics": {
-    "likes": 366,
-    "reposts": 37,
+    "likes": 370,
+    "reposts": 38,
     "replies": 117,
     "quotes": 14,
     "bookmarks": 15,
-    "views": 48390
+    "views": 48776
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797803136,
@@ -3191,14 +3266,14 @@
    "created_at": "2026-12-20T21:21:04Z",
    "ts": 1797801664,
    "metrics": {
-    "likes": 1207,
-    "reposts": 209,
-    "replies": 113,
-    "quotes": 14,
+    "likes": 1221,
+    "reposts": 213,
+    "replies": 116,
+    "quotes": 15,
     "bookmarks": 27,
-    "views": 34196
+    "views": 34590
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "related",
    "coins": [
     {
@@ -3225,8 +3300,8 @@
      "pre_launch": true,
      "px_at_launch": 3.7274741860011447e-05,
      "vol_after": 18190,
-     "hours_after": 10.18,
-     "measured_at": 1797838240,
+     "hours_after": 10.85,
+     "measured_at": 1797840550,
      "chg_since_launch": -100.0
     }
    ],
@@ -3263,14 +3338,14 @@
    "created_at": "2026-12-20T21:11:57Z",
    "ts": 1797801117,
    "metrics": {
-    "likes": 540,
+    "likes": 552,
     "reposts": 74,
     "replies": 60,
     "quotes": 9,
-    "bookmarks": 22,
-    "views": 37102
+    "bookmarks": 23,
+    "views": 37950
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797803136,
@@ -3309,9 +3384,9 @@
     "replies": 44,
     "quotes": 2,
     "bookmarks": 27,
-    "views": 36361
+    "views": 36625
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797803136,
@@ -3343,9 +3418,9 @@
     "replies": 1,
     "quotes": 0,
     "bookmarks": 0,
-    "views": 2707
+    "views": 2718
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797803136,
@@ -3380,9 +3455,9 @@
     "replies": 1,
     "quotes": 0,
     "bookmarks": 0,
-    "views": 2888
+    "views": 2899
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797803136,
@@ -3417,9 +3492,9 @@
     "replies": 19,
     "quotes": 0,
     "bookmarks": 4,
-    "views": 17018
+    "views": 17094
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797803136,
@@ -3491,9 +3566,9 @@
     "replies": 2,
     "quotes": 0,
     "bookmarks": 0,
-    "views": 3015
+    "views": 3029
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797800480,
@@ -3566,14 +3641,14 @@
    "created_at": "2026-12-20T21:00:30Z",
    "ts": 1797800430,
    "metrics": {
-    "likes": 182,
-    "reposts": 27,
+    "likes": 186,
+    "reposts": 28,
     "replies": 53,
     "quotes": 0,
-    "bookmarks": 14,
-    "views": 337553
+    "bookmarks": 15,
+    "views": 349551
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797800480,
@@ -3608,9 +3683,9 @@
     "replies": 1,
     "quotes": 0,
     "bookmarks": 0,
-    "views": 2813
+    "views": 2823
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797800480,
@@ -3643,9 +3718,9 @@
     "replies": 28,
     "quotes": 4,
     "bookmarks": 3,
-    "views": 15647
+    "views": 15708
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797800480,
@@ -3681,14 +3756,14 @@
    "created_at": "2026-12-20T20:52:29Z",
    "ts": 1797799949,
    "metrics": {
-    "likes": 4711,
-    "reposts": 337,
+    "likes": 4742,
+    "reposts": 339,
     "replies": 45,
     "quotes": 9,
-    "bookmarks": 990,
-    "views": 124386
+    "bookmarks": 992,
+    "views": 125161
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797800480,
@@ -3764,14 +3839,14 @@
    "created_at": "2026-12-20T20:48:05Z",
    "ts": 1797799685,
    "metrics": {
-    "likes": 152,
+    "likes": 154,
     "reposts": 6,
     "replies": 41,
     "quotes": 0,
     "bookmarks": 9,
-    "views": 16481
+    "views": 16562
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797800480,
@@ -3801,14 +3876,14 @@
    "created_at": "2026-12-20T20:46:45Z",
    "ts": 1797799605,
    "metrics": {
-    "likes": 762,
-    "reposts": 142,
-    "replies": 95,
+    "likes": 773,
+    "reposts": 145,
+    "replies": 96,
     "quotes": 11,
     "bookmarks": 21,
-    "views": 49539
+    "views": 49990
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797800480,
@@ -3838,14 +3913,14 @@
    "created_at": "2026-12-20T20:42:47Z",
    "ts": 1797799367,
    "metrics": {
-    "likes": 1944,
-    "reposts": 331,
-    "replies": 149,
-    "quotes": 101,
-    "bookmarks": 263,
-    "views": 746908
+    "likes": 1963,
+    "reposts": 335,
+    "replies": 152,
+    "quotes": 102,
+    "bookmarks": 265,
+    "views": 755217
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797800480,
@@ -3875,14 +3950,14 @@
    "created_at": "2026-12-20T20:38:39Z",
    "ts": 1797799119,
    "metrics": {
-    "likes": 232,
+    "likes": 233,
     "reposts": 6,
     "replies": 54,
     "quotes": 3,
     "bookmarks": 5,
-    "views": 21480
+    "views": 21578
    },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "related",
    "coins": [
     {
@@ -3951,14 +4026,14 @@
    "created_at": "2026-12-20T20:37:43Z",
    "ts": 1797799063,
    "metrics": {
-    "likes": 25556,
-    "reposts": 5362,
-    "replies": 4101,
-    "quotes": 7540,
-    "bookmarks": 5944,
-    "views": 7413390
+    "likes": 25793,
+    "reposts": 5409,
+    "replies": 4131,
+    "quotes": 7604,
+    "bookmarks": 5987,
+    "views": 7513191
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797800480,
@@ -4053,124 +4128,6 @@
    ]
   },
   {
-   "id": "2134743921788174760",
-   "url": "https://x.com/WhiteHouse/status/2134743921788174760",
-   "handle": "WhiteHouse",
-   "author_name": "The White House",
-   "avatar": "https://pbs.twimg.com/profile_images/2062605835256127489/atNMwHxg_200x200.jpg",
-   "author_followers": 5370960,
-   "verified": true,
-   "role": "celebrity",
-   "wallet_id": null,
-   "text": "https://trumpaccounts.gov",
-   "is_reply": false,
-   "reply_to": null,
-   "vip": false,
-   "quote": null,
-   "media": [],
-   "created_at": "2026-12-20T20:13:07Z",
-   "ts": 1797797587,
-   "metrics": {
-    "likes": 335,
-    "reposts": 87,
-    "replies": 48,
-    "quotes": 3,
-    "bookmarks": 12,
-    "views": 31890
-   },
-   "metrics_at": "2026-12-21T03:18:10+00:00",
-   "coin_match": "none",
-   "coins": [],
-   "first_seen": 1797800328,
-   "kw": [
-    "trumpaccounts",
-    "gov"
-   ]
-  },
-  {
-   "id": "2134743918445002840",
-   "url": "https://x.com/WhiteHouse/status/2134743918445002840",
-   "handle": "WhiteHouse",
-   "author_name": "The White House",
-   "avatar": "https://pbs.twimg.com/profile_images/2062605835256127489/atNMwHxg_200x200.jpg",
-   "author_followers": 5370960,
-   "verified": true,
-   "role": "celebrity",
-   "wallet_id": null,
-   "text": "The best gift you could give your children is long-term financial security with a Trump Account! 🎁\n\nJumpstart their American dream & get tax-advantaged investment accounts for U.S. citizens under 18 by downloading the official Trump Accounts app on the App Store or Google Play.",
-   "is_reply": false,
-   "reply_to": null,
-   "vip": false,
-   "quote": null,
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HaAeVZvXAAAiYfD.jpg?name=orig",
-     "alt": ""
-    }
-   ],
-   "created_at": "2026-12-20T20:13:06Z",
-   "ts": 1797797586,
-   "metrics": {
-    "likes": 4278,
-    "reposts": 993,
-    "replies": 696,
-    "quotes": 64,
-    "bookmarks": 156,
-    "views": 200860
-   },
-   "metrics_at": "2026-12-21T03:18:10+00:00",
-   "coin_match": "none",
-   "coins": [],
-   "first_seen": 1797800328,
-   "kw": [
-    "accounts",
-    "app",
-    "account",
-    "store"
-   ]
-  },
-  {
-   "id": "2134743763058663577",
-   "url": "https://x.com/blknoiz06/status/2134743763058663577",
-   "handle": "blknoiz06",
-   "author_name": "Ansem 🐂🀄️",
-   "avatar": "https://pbs.twimg.com/profile_images/2120295476029194240/GxsF3s-A_200x200.jpg",
-   "author_followers": 1435571,
-   "verified": true,
-   "role": "kol",
-   "wallet_id": null,
-   "text": "good article",
-   "is_reply": false,
-   "reply_to": null,
-   "vip": false,
-   "quote": {
-    "handle": "eladgil",
-    "text": "So much is happening in AI. Some random musings, many probably wrong https://x.com/i/article/2133660391771426816"
-   },
-   "media": [],
-   "created_at": "2026-12-20T20:12:29Z",
-   "ts": 1797797549,
-   "metrics": {
-    "likes": 132,
-    "reposts": 2,
-    "replies": 54,
-    "quotes": 0,
-    "bookmarks": 45,
-    "views": 58206
-   },
-   "metrics_at": "2026-12-21T08:01:03+00:00",
-   "coin_match": "none",
-   "coins": [],
-   "first_seen": 1797800480,
-   "kw": [
-    "article",
-    "random",
-    "musings",
-    "wrong"
-   ]
-  },
-  {
    "id": "2134714015230382402",
    "url": "https://x.com/GTAVI_Countdown/status/2134714015230382402",
    "handle": "GTAVI_Countdown",
@@ -4200,14 +4157,14 @@
    "created_at": "2026-12-20T18:14:16Z",
    "ts": 1797790456,
    "metrics": {
-    "likes": 4168,
-    "reposts": 190,
+    "likes": 4197,
+    "reposts": 191,
     "replies": 38,
     "quotes": 8,
-    "bookmarks": 353,
-    "views": 145662
+    "bookmarks": 360,
+    "views": 146700
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797790469,
@@ -4243,14 +4200,14 @@
    "created_at": "2026-12-20T16:51:46Z",
    "ts": 1797785506,
    "metrics": {
-    "likes": 2942,
-    "reposts": 131,
+    "likes": 2971,
+    "reposts": 133,
     "replies": 27,
     "quotes": 7,
-    "bookmarks": 248,
-    "views": 52447
+    "bookmarks": 253,
+    "views": 52772
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797786995,
@@ -4286,14 +4243,14 @@
    "created_at": "2026-12-20T15:47:22Z",
    "ts": 1797781642,
    "metrics": {
-    "likes": 16090,
-    "reposts": 672,
-    "replies": 76,
+    "likes": 16175,
+    "reposts": 673,
+    "replies": 77,
     "quotes": 26,
-    "bookmarks": 2660,
-    "views": 1293528
+    "bookmarks": 2675,
+    "views": 1302350
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797781749,
@@ -4329,14 +4286,14 @@
    "created_at": "2026-12-20T13:00:17Z",
    "ts": 1797771617,
    "metrics": {
-    "likes": 9485,
+    "likes": 9507,
     "reposts": 251,
     "replies": 62,
     "quotes": 17,
-    "bookmarks": 645,
-    "views": 454360
+    "bookmarks": 646,
+    "views": 456012
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797774362,
@@ -4372,14 +4329,14 @@
    "created_at": "2026-12-19T22:38:05Z",
    "ts": 1797719885,
    "metrics": {
-    "likes": 4926,
+    "likes": 4928,
     "reposts": 360,
     "replies": 59,
     "quotes": 19,
     "bookmarks": 374,
-    "views": 79033
+    "views": 79108
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797722130,
@@ -4420,9 +4377,9 @@
     "replies": 99,
     "quotes": 22,
     "bookmarks": 2776,
-    "views": 871093
+    "views": 871321
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797712140,
@@ -4459,7 +4416,7 @@
     "bookmarks": 0,
     "views": 1088
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797683492,
@@ -4495,14 +4452,14 @@
    "created_at": "2026-12-19T01:34:56Z",
    "ts": 1797644096,
    "metrics": {
-    "likes": 36943,
+    "likes": 36945,
     "reposts": 2152,
     "replies": 436,
     "quotes": 393,
     "bookmarks": 6779,
-    "views": 3408478
+    "views": 3411485
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797644681,
@@ -4539,7 +4496,7 @@
     "bookmarks": 2,
     "views": 1270
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797618653,
@@ -4576,7 +4533,7 @@
     "bookmarks": 0,
     "views": 839
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797615868,
@@ -4612,14 +4569,14 @@
    "created_at": "2026-12-18T15:00:00Z",
    "ts": 1797606000,
    "metrics": {
-    "likes": 4492,
+    "likes": 4493,
     "reposts": 323,
-    "replies": 697,
+    "replies": 701,
     "quotes": 43,
     "bookmarks": 258,
-    "views": 832534
+    "views": 832829
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797606004,
@@ -4660,9 +4617,9 @@
     "replies": 65,
     "quotes": 24,
     "bookmarks": 2436,
-    "views": 574241
+    "views": 574282
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797606004,
@@ -4699,7 +4656,7 @@
     "bookmarks": 0,
     "views": 811
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797817583,
@@ -4736,7 +4693,7 @@
     "bookmarks": 2,
     "views": 1364
    },
-   "metrics_at": "2026-12-21T08:01:04+00:00",
+   "metrics_at": "2026-12-21T08:17:50+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797822911,
