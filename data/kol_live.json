@@ -1,7 +1,89 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T10:09:47Z",
+ "updated_at": "2026-12-22T10:19:05Z",
  "items": [
+  {
+   "k": "solana:47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
+   "sym": "SPILLY",
+   "name": "Santa Pilly",
+   "chain": "solana",
+   "addr": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
+   "pair": "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo",
+   "img": "https://cdn.dexscreener.com/cms/images/NZ4n5Iln6YannkuO?width=800&height=800&quality=95&format=auto",
+   "kind": "runner",
+   "at": 1797934611852,
+   "px0": 0.001924,
+   "mc0": 1924124,
+   "h1": 48.16,
+   "m5": 57.31,
+   "age_h": 7.012,
+   "vol1h": 174232.04,
+   "h6": 423,
+   "badge": "big",
+   "kol": null,
+   "top_pct": 1.2,
+   "top_is": null,
+   "concentrated": false,
+   "evidence": [],
+   "tweeted_by": [],
+   "buyers1h": 3189,
+   "big": {
+    "h1": 48.16,
+    "h6": 423,
+    "acc": 3.4,
+    "txAcc": 2.4,
+    "br": 0.69
+   },
+   "tweet": null,
+   "trend": null,
+   "snap": {
+    "liq": 91875.27,
+    "vol1h": 174232.04,
+    "h1": 48.16,
+    "m5": 57.31,
+    "tx1h": 19181,
+    "age_h": 7.012,
+    "created": 1797909369986
+   },
+   "pred": {
+    "G": 0.362,
+    "scen": "med",
+    "sc": 75,
+    "as": true,
+    "h": {
+     "0.5": [
+      4,
+      16,
+      -1,
+      43
+     ],
+     "1": [
+      6,
+      25,
+      -2,
+      42
+     ],
+     "3": [
+      10,
+      40,
+      -5,
+      36
+     ],
+     "6": [
+      14,
+      60,
+      -12,
+      27
+     ],
+     "8": [
+      14,
+      60,
+      -16,
+      20
+     ]
+    }
+   }
+  },
   {
    "k": "bsc:0x92aa03137385F18539301349dcfC9EbC923fFb10",
    "sym": "SKYAI",
@@ -90,88 +172,6 @@
    },
    "mcNow": 62758570,
    "lastAt": 1797906562405
-  },
-  {
-   "k": "solana:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-   "sym": "BANTHROPIC",
-   "name": "Banthropic",
-   "chain": "solana",
-   "addr": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-   "pair": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
-   "img": "https://cdn.dexscreener.com/cms/images/4z4XC11jNioPoKn1?width=800&height=800&quality=95&format=auto",
-   "kind": "runner",
-   "at": 1797847868462,
-   "px0": 0.002273,
-   "mc0": 2272829,
-   "h1": 96.96,
-   "m5": 2.58,
-   "age_h": 10.918,
-   "vol1h": 466162.74,
-   "h6": 720,
-   "badge": "big",
-   "kol": null,
-   "top_pct": 1.0,
-   "top_is": null,
-   "concentrated": false,
-   "evidence": [],
-   "tweeted_by": [],
-   "buyers1h": 10003,
-   "big": {
-    "h1": 96.96,
-    "h6": 720,
-    "acc": 8.4,
-    "txAcc": 4.1,
-    "br": 0.68
-   },
-   "tweet": null,
-   "trend": null,
-   "snap": {
-    "liq": 100601.88,
-    "vol1h": 466162.74,
-    "h1": 96.96,
-    "m5": 2.58,
-    "tx1h": 26252,
-    "age_h": 10.918,
-    "created": 1797808562568
-   },
-   "pred": {
-    "G": 0.38,
-    "scen": "med",
-    "sc": 75,
-    "as": true,
-    "h": {
-     "0.5": [
-      4,
-      15,
-      -1,
-      44
-     ],
-     "1": [
-      5,
-      20,
-      -1,
-      42
-     ],
-     "3": [
-      9,
-      40,
-      -4,
-      36
-     ],
-     "6": [
-      13,
-      50,
-      -11,
-      27
-     ],
-     "8": [
-      14,
-      50,
-      -14,
-      21
-     ]
-    }
-   }
   }
  ]
 }
