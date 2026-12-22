@@ -1,85 +1,94 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T10:19:05Z",
+ "updated_at": "2026-12-22T10:38:17Z",
  "items": [
   {
-   "k": "solana:47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
-   "sym": "SPILLY",
-   "name": "Santa Pilly",
+   "k": "solana:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+   "sym": "Cheese",
+   "name": "치즈호랑이",
    "chain": "solana",
-   "addr": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
-   "pair": "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo",
-   "img": "https://cdn.dexscreener.com/cms/images/NZ4n5Iln6YannkuO?width=800&height=800&quality=95&format=auto",
+   "addr": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+   "pair": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
+   "img": "https://cdn.dexscreener.com/cms/images/LWDUyHFQ7p-coJUB?width=800&height=800&quality=95&format=auto",
    "kind": "runner",
-   "at": 1797934611852,
-   "px0": 0.001924,
-   "mc0": 1924124,
-   "h1": 48.16,
-   "m5": 57.31,
-   "age_h": 7.012,
-   "vol1h": 174232.04,
-   "h6": 423,
-   "badge": "big",
+   "at": 1797935286023,
+   "px0": 0.0007731,
+   "mc0": 771760,
+   "h1": 32.82,
+   "m5": 10.3,
+   "age_h": 40.36,
+   "vol1h": 55479.44,
+   "h6": 14.94,
+   "badge": "trend",
    "kol": null,
-   "top_pct": 1.2,
+   "top_pct": 2.8,
    "top_is": null,
    "concentrated": false,
    "evidence": [],
    "tweeted_by": [],
-   "buyers1h": 3189,
-   "big": {
-    "h1": 48.16,
-    "h6": 423,
-    "acc": 3.4,
-    "txAcc": 2.4,
-    "br": 0.69
-   },
+   "buyers1h": 1011,
+   "big": null,
    "tweet": null,
-   "trend": null,
+   "trend": {
+    "h1": 32.82,
+    "h6": 14.94,
+    "h24": 7.17,
+    "holders": 10571,
+    "t10": 21.6,
+    "t1": 2.8,
+    "br": 0.54,
+    "ins": 2633,
+    "vup": 1.6
+   },
    "snap": {
-    "liq": 91875.27,
-    "vol1h": 174232.04,
-    "h1": 48.16,
-    "m5": 57.31,
-    "tx1h": 19181,
-    "age_h": 7.012,
-    "created": 1797909369986
+    "liq": 63409.39,
+    "vol1h": 55479.44,
+    "h1": 32.82,
+    "m5": 10.3,
+    "tx1h": 2193,
+    "age_h": 40.36,
+    "created": 1797789989789
+   },
+   "pd": {
+    "b": 41,
+    "ath": 1308476,
+    "w": true
    },
    "pred": {
-    "G": 0.362,
+    "G": 0.311,
     "scen": "med",
-    "sc": 75,
-    "as": true,
+    "sc": 100,
+    "as": false,
     "h": {
      "0.5": [
       4,
-      16,
-      -1,
-      43
+      15,
+      -2,
+      41
      ],
      "1": [
-      6,
-      25,
-      -2,
-      42
+      5,
+      20,
+      -3,
+      39
      ],
      "3": [
-      10,
+      9,
       40,
-      -5,
-      36
+      -7,
+      33
      ],
      "6": [
-      14,
-      60,
-      -12,
-      27
+      13,
+      50,
+      -15,
+      25
      ],
      "8": [
-      14,
+      15,
       60,
-      -16,
-      20
+      -21,
+      19
      ]
     }
    }
