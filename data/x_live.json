@@ -1,7 +1,7 @@
 {
  "source": "FxTwitter public API (api.fxtwitter.com) — unofficial X mirror, no key; coins via DexScreener, candles via GeckoTerminal",
- "updated_at": "2026-12-22T06:01:27Z",
- "accounts_read": 50,
+ "updated_at": "2026-12-22T06:07:16Z",
+ "accounts_read": 7,
  "accounts": [
   "orangie",
   "Quanterty",
@@ -58,6 +58,49 @@
  ],
  "keep_hours": 12,
  "tweets": [
+  {
+   "id": "2135254952536863081",
+   "url": "https://x.com/elonmusk/status/2135254952536863081",
+   "handle": "elonmusk",
+   "author_name": "Elon Musk",
+   "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
+   "author_followers": 239271534,
+   "verified": true,
+   "role": "celebrity",
+   "wallet_id": null,
+   "text": "@ArthurMacwaters Yes",
+   "is_reply": true,
+   "reply_to": {
+    "handle": "ArthurMacwaters",
+    "id": "2135253187305378101",
+    "url": "https://x.com/ArthurMacwaters/status/2135253187305378101",
+    "text": "this is insane \n\nas of now, the **MAJORITY** of all AI R&D work at Anthropic is done by Claude \n\ncan you feel the singularity?!",
+    "name": "Arthur MacWaters"
+   },
+   "vip": true,
+   "quote": null,
+   "media": [],
+   "created_at": "2026-12-22T06:03:46Z",
+   "ts": 1797919426,
+   "metrics": {
+    "likes": 73,
+    "reposts": 6,
+    "replies": 15,
+    "quotes": 0,
+    "bookmarks": 1,
+    "views": 13252
+   },
+   "metrics_at": "2026-12-22T06:06:41+00:00",
+   "coin_match": "none",
+   "coins": [],
+   "first_seen": 1797919486,
+   "kw": [
+    "majority",
+    "arthurmacwaters",
+    "anthropic",
+    "claude"
+   ]
+  },
   {
    "id": "2135254082264633359",
    "url": "https://x.com/binance/status/2135254082264633359",
@@ -243,16 +286,39 @@
    "created_at": "2026-12-22T05:55:42Z",
    "ts": 1797918942,
    "metrics": {
-    "likes": 950,
-    "reposts": 102,
-    "replies": 200,
-    "quotes": 18,
-    "bookmarks": 28,
-    "views": 318106
+    "likes": 1547,
+    "reposts": 187,
+    "replies": 289,
+    "quotes": 33,
+    "bookmarks": 42,
+    "views": 375995
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
-   "coin_match": "none",
-   "coins": [],
+   "metrics_at": "2026-12-22T06:06:41+00:00",
+   "coin_match": "related",
+   "coins": [
+    {
+     "chain": "solana",
+     "address": "JASqk81WNZWjRW78Lu1CJrCozojXDbesEpWyKkYfLrAs",
+     "symbol": "EARTH",
+     "name": "Made on Earth",
+     "image": null,
+     "mcap": 0.03,
+     "liquidity": null,
+     "price_usd": 2.556e-11,
+     "change_h24": null,
+     "volume_h24": null,
+     "pair": "8M472yTcxFTrPK6f78qisvy4PdC4TwjmhxsHrJo9hc1t",
+     "dex": "pumpswap",
+     "pair_created_at": 1797919368000,
+     "dexscreener": "https://dexscreener.com/solana/8m472ytcxftrpk6f78qisvy4pdc4twjmhxshrjo9hc1t",
+     "kyvo": true,
+     "rel": "related",
+     "kw": "earth",
+     "match": "related",
+     "alts": 2,
+     "pumping": false
+    }
+   ],
    "first_seen": 1797919057,
    "kw": [
     "earth",
@@ -283,14 +349,14 @@
    "created_at": "2026-12-22T05:51:22Z",
    "ts": 1797918682,
    "metrics": {
-    "likes": 1366,
-    "reposts": 133,
-    "replies": 191,
-    "quotes": 9,
-    "bookmarks": 33,
-    "views": 341662
+    "likes": 1818,
+    "reposts": 170,
+    "replies": 230,
+    "quotes": 13,
+    "bookmarks": 38,
+    "views": 374470
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:41+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797918757,
@@ -324,14 +390,14 @@
    "created_at": "2026-12-22T05:34:57Z",
    "ts": 1797917697,
    "metrics": {
-    "likes": 599,
-    "reposts": 32,
-    "replies": 90,
+    "likes": 649,
+    "reposts": 34,
+    "replies": 93,
     "quotes": 5,
-    "bookmarks": 14,
-    "views": 27115
+    "bookmarks": 16,
+    "views": 28408
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:41+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797918457,
@@ -364,14 +430,14 @@
    "created_at": "2026-12-22T05:34:16Z",
    "ts": 1797917656,
    "metrics": {
-    "likes": 1267,
-    "reposts": 147,
-    "replies": 295,
-    "quotes": 15,
-    "bookmarks": 22,
-    "views": 464599
+    "likes": 1345,
+    "reposts": 152,
+    "replies": 299,
+    "quotes": 17,
+    "bookmarks": 24,
+    "views": 485663
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:41+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797918457,
@@ -406,14 +472,14 @@
    "created_at": "2026-12-22T05:33:02Z",
    "ts": 1797917582,
    "metrics": {
-    "likes": 771,
-    "reposts": 67,
-    "replies": 87,
+    "likes": 879,
+    "reposts": 74,
+    "replies": 95,
     "quotes": 5,
-    "bookmarks": 18,
-    "views": 30238
+    "bookmarks": 21,
+    "views": 32671
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:41+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797918457,
@@ -449,14 +515,14 @@
    "created_at": "2026-12-22T05:31:40Z",
    "ts": 1797917500,
    "metrics": {
-    "likes": 767,
-    "reposts": 44,
-    "replies": 116,
+    "likes": 807,
+    "reposts": 46,
+    "replies": 119,
     "quotes": 6,
     "bookmarks": 12,
-    "views": 23702
+    "views": 24812
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:41+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797918457,
@@ -492,14 +558,14 @@
    "created_at": "2026-12-22T05:31:17Z",
    "ts": 1797917477,
    "metrics": {
-    "likes": 825,
-    "reposts": 39,
-    "replies": 120,
+    "likes": 874,
+    "reposts": 40,
+    "replies": 124,
     "quotes": 4,
-    "bookmarks": 12,
-    "views": 29893
+    "bookmarks": 13,
+    "views": 31239
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:41+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797918457,
@@ -535,14 +601,14 @@
    "created_at": "2026-12-22T05:30:08Z",
    "ts": 1797917408,
    "metrics": {
-    "likes": 938,
-    "reposts": 65,
-    "replies": 106,
-    "quotes": 24,
-    "bookmarks": 44,
-    "views": 40388
+    "likes": 1259,
+    "reposts": 82,
+    "replies": 121,
+    "quotes": 29,
+    "bookmarks": 56,
+    "views": 48630
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:41+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797918457,
@@ -656,14 +722,14 @@
    "created_at": "2026-12-22T04:32:06Z",
    "ts": 1797913926,
    "metrics": {
-    "likes": 1430,
-    "reposts": 81,
-    "replies": 164,
+    "likes": 1461,
+    "reposts": 82,
+    "replies": 165,
     "quotes": 4,
-    "bookmarks": 28,
-    "views": 47334
+    "bookmarks": 31,
+    "views": 48416
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:41+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797914116,
@@ -696,14 +762,14 @@
    "created_at": "2026-12-22T04:23:31Z",
    "ts": 1797913411,
    "metrics": {
-    "likes": 47,
+    "likes": 50,
     "reposts": 0,
     "replies": 10,
     "quotes": 0,
     "bookmarks": 1,
-    "views": 8307
+    "views": 8598
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:41+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797913411,
@@ -1185,9 +1251,9 @@
     "replies": 6,
     "quotes": 1,
     "bookmarks": 2,
-    "views": 5304
+    "views": 5334
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:41+00:00",
    "coin_match": "named",
    "coins": [
     {
@@ -2387,9 +2453,9 @@
     "replies": 2,
     "quotes": 0,
     "bookmarks": 2,
-    "views": 3058
+    "views": 3074
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:40+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797890460,
@@ -2427,9 +2493,9 @@
     "replies": 4,
     "quotes": 0,
     "bookmarks": 3,
-    "views": 3731
+    "views": 3751
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:40+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797890460,
@@ -2465,14 +2531,14 @@
    "created_at": "2026-12-21T21:51:17Z",
    "ts": 1797889877,
    "metrics": {
-    "likes": 355,
+    "likes": 357,
     "reposts": 45,
     "replies": 151,
     "quotes": 41,
     "bookmarks": 63,
-    "views": 134584
+    "views": 135398
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:40+00:00",
    "coin_match": "related",
    "coins": [
     {
@@ -3776,9 +3842,9 @@
     "replies": 66,
     "quotes": 13,
     "bookmarks": 39,
-    "views": 28984
+    "views": 29057
    },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
+   "metrics_at": "2026-12-22T06:06:40+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1797886890,
@@ -5197,52 +5263,6 @@
     "admin",
     "republicans",
     "farm"
-   ]
-  },
-  {
-   "id": "2135073255539216701",
-   "url": "https://x.com/theunipcs/status/2135073255539216701",
-   "handle": "theunipcs",
-   "author_name": "Unipcs (aka 'Bonk Guy') 🎒",
-   "avatar": "https://pbs.twimg.com/profile_images/1755899881783185408/Mtp0uwfM_200x200.jpg",
-   "author_followers": 340964,
-   "verified": true,
-   "role": "kol",
-   "wallet_id": null,
-   "text": "one of the most atrocious customer experiences i've ever had with a crypto CEX is with @Bybit_Official\n\nhere's what happened:\n\non December 18, i attempted to withdraw funds from Bybit to my KuCoin wallet\n\nthe transaction was rejected\n\ni contacted Bybit customer support to understand what happened and was explicitly advised to try the withdrawal again\n\nminutes later, they emailed me that my account had been CLOSED and that the decision was final\n\ni tried appealing the decision, but Bybit insisted there was absolutely nothing they could do\n\nafter doing some digging, i eventually discovered that the EU had sanctioned KuCoin on December 17\n\nsomething i wasn't even aware of when i attempted the withdrawal\n\nnow, here's what makes this whole situation particularly ridiculous:\n\nBybit sent absolutely no email notifying users that KuCoin had become sanctioned and that attempting to transfer funds there could result in account closure (i checked again while typing this btw, still nothing!)\n\nthis happened barely 24 hours after the EU sanctions were announced, and i'm not even sure Bybit had published any official communication about it at the time\n\nBybit REJECTED the withdrawal in the first place, meaning my funds never even reached KuCoin and no sanctions violation was completed\n\nthink about that for a second\n\ni've been a Bybit customer for years and transact eight figures annually on their platform\n\nand apparently, attempting to withdraw funds to a wallet belonging to what was previously a top 10 CEX (which Bybit blocked), barely 24 hours after it became subject to EU sanctions, is enough to get your entire account permanently closed\n\nno warning\n\nno meaningful explanation\n\nno opportunity to rectify the situation\n\njust an immediate account closure and a final decision\n\nbut perhaps the most absurd part is that i actually CONTACTED THEIR CUSTOMER SUPPORT because i was confused about why my withdrawal wasn't going through in the first place\n\ninstead of explaining the newly introduced sanctions, informing me of the implications, and advising me on how to avoid running into compliance issues, THEIR OWN SUPPORT AGENT TOLD ME TO TRY THE WITHDRAWAL AGAIN\n\nand then my account was closed minutes later\n\nthe irony is almost unbelievable\n\nBybit is literally the ONLY CEX i've publicly recommended on this platform\n\ni've introduced their brand to millions of people through my viral perps trades and have consistently sent them business over the years\n\nand THIS is how they choose to treat a long-standing customer?\n\nhonestly, i've seen some pretty questionable things from crypto exchanges over the years, but this experience with Bybit takes the cake\n\ntruly an absolutely atrocious customer experience",
-   "is_reply": false,
-   "reply_to": null,
-   "vip": false,
-   "quote": {
-    "handle": "Deebs_DeFi",
-    "text": "@theunipcs what spurred this tweet lol?"
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HaFJe8pWQAA1IRe.jpg?name=orig",
-     "alt": ""
-    }
-   ],
-   "created_at": "2026-12-21T18:01:46Z",
-   "ts": 1797876106,
-   "metrics": {
-    "likes": 1482,
-    "reposts": 122,
-    "replies": 278,
-    "quotes": 36,
-    "bookmarks": 188,
-    "views": 190708
-   },
-   "metrics_at": "2026-12-22T06:00:59+00:00",
-   "coin_match": "none",
-   "coins": [],
-   "first_seen": 1797876954,
-   "kw": [
-    "bybit",
-    "customer",
-    "cex",
-    "support"
    ]
   },
   {
