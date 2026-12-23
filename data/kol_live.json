@@ -1,7 +1,94 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T02:10:57Z",
+ "updated_at": "2026-12-23T02:24:36Z",
  "items": [
+  {
+   "k": "solana:GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
+   "sym": "SOLG",
+   "name": "Solana Genesis",
+   "chain": "solana",
+   "addr": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
+   "pair": "4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2",
+   "img": "https://cdn.dexscreener.com/cms/images/s8qvWZUE_oK4MZwW?width=800&height=800&quality=95&format=auto",
+   "kind": "runner",
+   "at": 1797992540320,
+   "px0": 7.56e-05,
+   "mc0": 75539,
+   "h1": 183,
+   "m5": 37.82,
+   "age_h": 0.378,
+   "vol1h": 198006.98,
+   "h6": 183,
+   "badge": "etrend",
+   "kol": null,
+   "top_pct": null,
+   "top_is": null,
+   "concentrated": null,
+   "evidence": [],
+   "tweeted_by": [],
+   "buyers1h": null,
+   "big": null,
+   "tweet": null,
+   "trend": {
+    "h1": 183,
+    "m5": 37.82,
+    "age_h": 0.38,
+    "holders": 1699,
+    "t10": 18.2,
+    "t1": 3.0,
+    "br": 0.56,
+    "tx1h": 6600
+   },
+   "snap": {
+    "liq": 17231.15,
+    "vol1h": 198006.98,
+    "h1": 183,
+    "m5": 37.82,
+    "tx1h": 6600,
+    "age_h": 0.378,
+    "created": 1797991179074
+   },
+   "pred": {
+    "G": 0.158,
+    "scen": "low",
+    "sc": 82,
+    "as": false,
+    "h": {
+     "0.5": [
+      7,
+      30,
+      -16,
+      33
+     ],
+     "1": [
+      10,
+      40,
+      -23,
+      32
+     ],
+     "3": [
+      11,
+      40,
+      -45,
+      27
+     ],
+     "6": [
+      25,
+      90,
+      -64,
+      20,
+      1
+     ],
+     "8": [
+      25,
+      90,
+      -70,
+      16,
+      1
+     ]
+    }
+   }
+  },
   {
    "k": "solana:FyEFjpG9qWW4Nhc2hvycRnFuVt3RgtL4AzHJYboWS2oF",
    "sym": "ZAT",
@@ -625,95 +712,6 @@
      ]
     }
    }
-  },
-  {
-   "k": "bsc:0x92aa03137385F18539301349dcfC9EbC923fFb10",
-   "sym": "SKYAI",
-   "name": "SKYAI",
-   "chain": "bsc",
-   "addr": "0x92aa03137385F18539301349dcfC9EbC923fFb10",
-   "pair": "0xbC42145d5A574EDe9b8860FCa2A49EB7B239Efa5",
-   "img": "https://cdn.dexscreener.com/cms/images/256202a9ad78ad03408df2fdb4902d2dabf76fa3434945b68870f87614f2eca0?width=800&height=800&quality=95&format=auto",
-   "kind": "runner",
-   "at": 1797905801128,
-   "px0": 0.06041,
-   "mc0": 60320332,
-   "h1": 32.25,
-   "m5": 0.8,
-   "age_h": 14662.576,
-   "vol1h": 3653357.99,
-   "h6": -5.87,
-   "badge": "big",
-   "kol": null,
-   "top_pct": null,
-   "top_is": null,
-   "concentrated": false,
-   "evidence": [],
-   "tweeted_by": [],
-   "buyers1h": 720,
-   "big": {
-    "h1": 32.25,
-    "h6": -5.87,
-    "acc": 3.3,
-    "txAcc": 2.4,
-    "br": 0.57
-   },
-   "tweet": null,
-   "trend": null,
-   "snap": {
-    "liq": 5749263.05,
-    "vol1h": 3653357.99,
-    "h1": 32.25,
-    "m5": 0.8,
-    "tx1h": 7130,
-    "age_h": 14662.576,
-    "created": 1745120525972
-   },
-   "pd": {
-    "b": 49,
-    "ath": 117995544,
-    "w": true
-   },
-   "pred": {
-    "G": 0.25,
-    "scen": "low",
-    "sc": 75,
-    "as": true,
-    "h": {
-     "0.5": [
-      1,
-      4,
-      -1,
-      37
-     ],
-     "1": [
-      2,
-      6,
-      -1,
-      36
-     ],
-     "3": [
-      3,
-      10,
-      -3,
-      31
-     ],
-     "6": [
-      4,
-      15,
-      -5,
-      23
-     ],
-     "8": [
-      4,
-      17,
-      -7,
-      18
-     ]
-    }
-   },
-   "mcNow": 62758570,
-   "lastAt": 1797906562405
   }
  ]
 }
