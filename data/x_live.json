@@ -1,7 +1,7 @@
 {
  "source": "FxTwitter public API (api.fxtwitter.com) — unofficial X mirror, no key; coins via DexScreener, candles via GeckoTerminal",
- "updated_at": "2026-12-23T18:47:29Z",
- "accounts_read": 52,
+ "updated_at": "2026-12-23T18:57:11Z",
+ "accounts_read": 1,
  "accounts": [
   "orangie",
   "Quanterty",
@@ -738,8 +738,31 @@
     "views": 34985
    },
    "metrics_at": "2026-12-23T18:46:30+00:00",
-   "coin_match": "none",
-   "coins": [],
+   "coin_match": "related",
+   "coins": [
+    {
+     "chain": "solana",
+     "address": "6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump",
+     "symbol": "KEKIUS",
+     "name": "Kekius Maximus Persona",
+     "image": "https://cdn.dexscreener.com/cms/images/xxwA1dFC4kGkBdD1?width=800&height=800&quality=95&format=auto",
+     "mcap": 220607,
+     "liquidity": 48615.9,
+     "price_usd": 0.0002206,
+     "change_h24": 449,
+     "volume_h24": 437763.96,
+     "pair": "HuiVESn55KSDiRtiUqBhwDK8wR3R41uch7MdAEiyT84p",
+     "dex": "pumpswap",
+     "pair_created_at": 1798049941000,
+     "dexscreener": "https://dexscreener.com/solana/huivesn55ksdirtiuqbhwdk8wr3r41uch7mdaeiyt84p",
+     "kyvo": true,
+     "rel": "related",
+     "kw": "kekius",
+     "match": "related",
+     "alts": 2,
+     "pumping": false
+    }
+   ],
    "first_seen": 1798051536,
    "kw": [
     "sir",
@@ -1611,10 +1634,10 @@
      "name": "TRX TRC20",
      "image": null,
      "mcap": 32160412,
-     "liquidity": 32128270.31,
+     "liquidity": 32128273.34,
      "price_usd": 0.03216,
      "change_h24": 0.01,
-     "volume_h24": 191237.96,
+     "volume_h24": 227237.96,
      "pair": "2oBGHgitPuiXjw4sh3nv3eKfUhzRbL82PVym8iLt8VQU",
      "dex": "raydium",
      "pair_created_at": 1798018883000,
@@ -1623,7 +1646,13 @@
      "match": "cashtag",
      "rel": "named",
      "mention": "$TRON",
-     "pumping": false
+     "pumping": false,
+     "px_at_tweet": 0.03215142378673413,
+     "vol_1h_before": 36021,
+     "vol_after": 72003,
+     "hours_after": 1.97,
+     "measured_at": 1798052062,
+     "chg_since_tweet": 0.0
     }
    ],
    "first_seen": 1798045258,
@@ -1845,14 +1874,14 @@
    "created_at": "2026-12-23T16:25:42Z",
    "ts": 1798043142,
    "metrics": {
-    "likes": 211,
+    "likes": 213,
     "reposts": 13,
-    "replies": 143,
+    "replies": 144,
     "quotes": 4,
     "bookmarks": 5,
-    "views": 25430
+    "views": 25846
    },
-   "metrics_at": "2026-12-23T18:46:26+00:00",
+   "metrics_at": "2026-12-23T18:56:20+00:00",
    "coin_match": "related",
    "coins": [
     {
@@ -3267,11 +3296,11 @@
      "symbol": "MASK",
      "name": "Nullmask",
      "image": "https://cdn.dexscreener.com/cms/images/PB5UxIQwiLEbEuxL?width=800&height=800&quality=95&format=auto",
-     "mcap": 5635575,
-     "liquidity": 368334.49,
-     "price_usd": 0.0103,
-     "change_h24": 30.06,
-     "volume_h24": 482905.01,
+     "mcap": 5675829,
+     "liquidity": 370504.32,
+     "price_usd": 0.01038,
+     "change_h24": 29.97,
+     "volume_h24": 483551.72,
      "pair": "4GWh5saKgzoukhhj4Rh3p5FmPU6yPuAexV6FaH5JQYfm",
      "dex": "raydium",
      "pair_created_at": 1790161463000,
@@ -3285,7 +3314,7 @@
      "vol_after": 181846,
      "hours_after": 6.03,
      "measured_at": 1798050876,
-     "chg_since_tweet": -0.2,
+     "chg_since_tweet": 0.6,
      "pumping": false
     }
    ],
@@ -3911,11 +3940,11 @@
      "symbol": "USELESS",
      "name": "USELESS COIN",
      "image": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
-     "mcap": 110182270,
-     "liquidity": 2684276.43,
-     "price_usd": 0.1101,
-     "change_h24": 4.4,
-     "volume_h24": 862231.55,
+     "mcap": 110974933,
+     "liquidity": 2694830.33,
+     "price_usd": 0.1109,
+     "change_h24": 5.2,
+     "volume_h24": 863110.78,
      "pair": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
      "dex": "raydium",
      "pair_created_at": 1746886996000,
@@ -3930,7 +3959,7 @@
      "vol_after": 116689,
      "hours_after": 4.98,
      "measured_at": 1798038515,
-     "chg_since_tweet": 0.7
+     "chg_since_tweet": 1.4
     }
    ],
    "first_seen": 1798021852,
@@ -4941,49 +4970,6 @@
     "cybercabs",
     "driver",
     "austin"
-   ]
-  },
-  {
-   "id": "2135629334841065846",
-   "url": "https://x.com/elonmusk/status/2135629334841065846",
-   "handle": "elonmusk",
-   "author_name": "Elon Musk",
-   "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
-   "author_followers": 239284292,
-   "verified": true,
-   "role": "celebrity",
-   "wallet_id": null,
-   "text": "@himanshustwts 😂",
-   "is_reply": true,
-   "reply_to": {
-    "handle": "himanshustwts",
-    "id": "2135576087979872709",
-    "url": "https://x.com/himanshustwts/status/2135576087979872709",
-    "text": "LMFAO what is going on in san francisco",
-    "name": "himanshu"
-   },
-   "vip": true,
-   "quote": null,
-   "media": [],
-   "created_at": "2026-12-23T06:51:26Z",
-   "ts": 1798008686,
-   "metrics": {
-    "likes": 2790,
-    "reposts": 95,
-    "replies": 215,
-    "quotes": 12,
-    "bookmarks": 54,
-    "views": 101440
-   },
-   "metrics_at": "2026-12-23T16:02:18+00:00",
-   "coin_match": "none",
-   "coins": [],
-   "first_seen": 1798008791,
-   "kw": [
-    "lmfao",
-    "himanshustwts",
-    "san",
-    "francisco"
    ]
   },
   {
