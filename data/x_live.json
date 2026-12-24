@@ -1,7 +1,7 @@
 {
  "source": "FxTwitter public API (api.fxtwitter.com) — unofficial X mirror, no key; coins via DexScreener, candles via GeckoTerminal",
- "updated_at": "2026-12-24T12:16:47Z",
- "accounts_read": 52,
+ "updated_at": "2026-12-24T12:30:59Z",
+ "accounts_read": 1,
  "accounts": [
   "orangie",
   "Quanterty",
@@ -214,8 +214,37 @@
     "views": 30516
    },
    "metrics_at": "2026-12-24T12:16:10+00:00",
-   "coin_match": "none",
-   "coins": [],
+   "coin_match": "related",
+   "coins": [
+    {
+     "chain": "solana",
+     "address": "Gu9FqC6be79GtZZtx5S7da8MGwbKMyhUrzR6jDW5dzU2",
+     "symbol": "KNITMAS",
+     "name": "Merry Knitmas",
+     "image": null,
+     "mcap": 15565,
+     "liquidity": 2.63,
+     "price_usd": 1.556e-05,
+     "change_h24": 26.62,
+     "volume_h24": 123928.69,
+     "pair": "5C1k78NUYifiaTqNuMKooPWFKRag5rkQ2xJDyrdXRuJF",
+     "dex": "meteora",
+     "pair_created_at": 1798115103000,
+     "dexscreener": "https://dexscreener.com/solana/5c1k78nuyifiatqnumkoopwfkrag5rkq2xjdyrdxrujf",
+     "kyvo": true,
+     "rel": "related",
+     "kw": "knitmas",
+     "match": "related",
+     "alts": 1,
+     "pre_launch": true,
+     "px_at_launch": 1.2494454771583716e-05,
+     "vol_after": 116717,
+     "hours_after": 0.47,
+     "measured_at": 1798115155,
+     "chg_since_launch": 24.5,
+     "pumping": true
+    }
+   ],
    "first_seen": 1798113672,
    "kw": [
     "merry",
@@ -446,14 +475,14 @@
    "created_at": "2026-12-24T10:49:58Z",
    "ts": 1798109398,
    "metrics": {
-    "likes": 2077,
-    "reposts": 220,
-    "replies": 171,
-    "quotes": 49,
-    "bookmarks": 83,
-    "views": 198831
+    "likes": 2207,
+    "reposts": 232,
+    "replies": 178,
+    "quotes": 52,
+    "bookmarks": 95,
+    "views": 207599
    },
-   "metrics_at": "2026-12-24T12:16:10+00:00",
+   "metrics_at": "2026-12-24T12:25:17+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798109950,
@@ -712,8 +741,8 @@
      "pre_launch": true,
      "px_at_launch": 0.0071075992926344575,
      "vol_after": 14920,
-     "hours_after": 2.24,
-     "measured_at": 1798114533,
+     "hours_after": 2.48,
+     "measured_at": 1798115312,
      "chg_since_launch": 217.0
     }
    ],
@@ -856,11 +885,11 @@
      "symbol": "USELESS",
      "name": "USELESS COIN",
      "image": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
-     "mcap": 118370159,
-     "liquidity": 2805362.12,
-     "price_usd": 0.1183,
-     "change_h24": 7.09,
-     "volume_h24": 526009.21,
+     "mcap": 119623122,
+     "liquidity": 2821819.84,
+     "price_usd": 0.1196,
+     "change_h24": 8.08,
+     "volume_h24": 521996.15,
      "pair": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
      "dex": "raydium",
      "pair_created_at": 1746886996000,
@@ -875,7 +904,7 @@
      "vol_after": 172935,
      "hours_after": 2.85,
      "measured_at": 1798112261,
-     "chg_since_tweet": -1.7
+     "chg_since_tweet": -0.6
     }
    ],
    "first_seen": 1798102889,
@@ -1042,14 +1071,14 @@
    "created_at": "2026-12-24T07:54:07Z",
    "ts": 1798098847,
    "metrics": {
-    "likes": 248,
-    "reposts": 28,
+    "likes": 258,
+    "reposts": 29,
     "replies": 62,
     "quotes": 6,
     "bookmarks": 9,
-    "views": 32005
+    "views": 32790
    },
-   "metrics_at": "2026-12-24T12:16:10+00:00",
+   "metrics_at": "2026-12-24T12:30:31+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798099158,
@@ -1082,14 +1111,14 @@
    "created_at": "2026-12-24T07:50:38Z",
    "ts": 1798098638,
    "metrics": {
-    "likes": 2521,
-    "reposts": 324,
-    "replies": 832,
+    "likes": 2628,
+    "reposts": 340,
+    "replies": 856,
     "quotes": 87,
-    "bookmarks": 162,
-    "views": 1348853
+    "bookmarks": 169,
+    "views": 1407894
    },
-   "metrics_at": "2026-12-24T12:16:10+00:00",
+   "metrics_at": "2026-12-24T12:30:31+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798099158,
@@ -1138,11 +1167,11 @@
      "symbol": "TRON",
      "name": "TRX TRC20",
      "image": null,
-     "mcap": 32160403,
-     "liquidity": 32128321.94,
+     "mcap": 32160402,
+     "liquidity": 32128324.98,
      "price_usd": 0.03216,
      "change_h24": null,
-     "volume_h24": 792154.22,
+     "volume_h24": 828129.84,
      "pair": "2oBGHgitPuiXjw4sh3nv3eKfUhzRbL82PVym8iLt8VQU",
      "dex": "raydium",
      "pair_created_at": 1798018883000,
@@ -1155,8 +1184,8 @@
      "px_at_tweet": 0.03210626752522596,
      "vol_1h_before": 35958,
      "vol_after": 143953,
-     "hours_after": 3.9,
-     "measured_at": 1798112413,
+     "hours_after": 4.53,
+     "measured_at": 1798114683,
      "chg_since_tweet": 0.2
     }
    ],
@@ -1188,14 +1217,14 @@
    "created_at": "2026-12-24T07:43:10Z",
    "ts": 1798098190,
    "metrics": {
-    "likes": 391,
+    "likes": 408,
     "reposts": 32,
-    "replies": 49,
+    "replies": 50,
     "quotes": 7,
-    "bookmarks": 26,
-    "views": 37907
+    "bookmarks": 27,
+    "views": 38820
    },
-   "metrics_at": "2026-12-24T12:16:10+00:00",
+   "metrics_at": "2026-12-24T12:30:31+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798099158,
@@ -1244,7 +1273,7 @@
      "mcap": 705323,
      "liquidity": 318014.77,
      "price_usd": 146.2,
-     "change_h24": 0.89,
+     "change_h24": 0.9,
      "volume_h24": 784.34,
      "pair": "0x0d662a58507a46cd6a22632228306dc0d9c26f5fce90c37ced3b8358db33deb3",
      "dex": "uniswap",
@@ -1257,9 +1286,9 @@
      "pumping": false,
      "px_at_tweet": 150.182997918883,
      "vol_1h_before": 0,
-     "vol_after": 113817,
-     "hours_after": 4.3,
-     "measured_at": 1798113034,
+     "vol_after": 114550,
+     "hours_after": 4.93,
+     "measured_at": 1798115312,
      "chg_since_tweet": -2.7
     },
     {
@@ -1271,8 +1300,8 @@
      "mcap": 64266488,
      "liquidity": 64110009.3,
      "price_usd": 0.0006426,
-     "change_h24": -0.01,
-     "volume_h24": 1465547.23,
+     "change_h24": null,
+     "volume_h24": 1424325.33,
      "pair": "6XviGvxWmMfEMHwgSPCKYFTngoVujByAxN5h19SUMdiV",
      "dex": "raydium",
      "pair_created_at": 1796226528000,
@@ -1308,14 +1337,14 @@
    "created_at": "2026-12-24T07:34:40Z",
    "ts": 1798097680,
    "metrics": {
-    "likes": 12796,
-    "reposts": 1049,
-    "replies": 917,
-    "quotes": 130,
-    "bookmarks": 508,
-    "views": 1314662
+    "likes": 13336,
+    "reposts": 1087,
+    "replies": 930,
+    "quotes": 133,
+    "bookmarks": 521,
+    "views": 1359129
    },
-   "metrics_at": "2026-12-24T12:16:10+00:00",
+   "metrics_at": "2026-12-24T12:30:31+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798099158,
@@ -1479,9 +1508,9 @@
     "replies": 107,
     "quotes": 3,
     "bookmarks": 1,
-    "views": 25452
+    "views": 25607
    },
-   "metrics_at": "2026-12-24T12:16:10+00:00",
+   "metrics_at": "2026-12-24T12:25:17+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798095820,
@@ -1517,14 +1546,14 @@
    "created_at": "2026-12-24T06:48:48Z",
    "ts": 1798094928,
    "metrics": {
-    "likes": 1656,
+    "likes": 1692,
     "reposts": 99,
-    "replies": 248,
+    "replies": 251,
     "quotes": 12,
     "bookmarks": 25,
-    "views": 52578
+    "views": 53456
    },
-   "metrics_at": "2026-12-24T12:16:10+00:00",
+   "metrics_at": "2026-12-24T12:30:31+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798095820,
@@ -1573,11 +1602,11 @@
      "symbol": "TRON",
      "name": "TRX TRC20",
      "image": null,
-     "mcap": 32160403,
-     "liquidity": 32128321.94,
+     "mcap": 32160402,
+     "liquidity": 32128324.98,
      "price_usd": 0.03216,
      "change_h24": null,
-     "volume_h24": 792154.22,
+     "volume_h24": 828129.84,
      "pair": "2oBGHgitPuiXjw4sh3nv3eKfUhzRbL82PVym8iLt8VQU",
      "dex": "raydium",
      "pair_created_at": 1798018883000,
@@ -1816,14 +1845,14 @@
    "created_at": "2026-12-24T05:25:31Z",
    "ts": 1798089931,
    "metrics": {
-    "likes": 10110,
-    "reposts": 316,
-    "replies": 257,
+    "likes": 10540,
+    "reposts": 322,
+    "replies": 264,
     "quotes": 12,
-    "bookmarks": 83,
-    "views": 169424
+    "bookmarks": 84,
+    "views": 176360
    },
-   "metrics_at": "2026-12-24T12:16:10+00:00",
+   "metrics_at": "2026-12-24T12:30:31+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798092455,
@@ -2552,8 +2581,8 @@
      "pre_launch": true,
      "px_at_launch": 2.5088562754581366e-05,
      "vol_after": 98073,
-     "hours_after": 10.17,
-     "measured_at": 1798112734,
+     "hours_after": 10.74,
+     "measured_at": 1798114683,
      "chg_since_launch": -95.3
     }
    ],
@@ -2600,49 +2629,6 @@
     "hit",
     "button",
     "forward"
-   ]
-  },
-  {
-   "id": "2135893482242007366",
-   "url": "https://x.com/CryptoHayes/status/2135893482242007366",
-   "handle": "CryptoHayes",
-   "author_name": "Arthur Hayes",
-   "avatar": "https://pbs.twimg.com/profile_images/2089662301268025344/yc8Jl5zr_200x200.jpg",
-   "author_followers": 824935,
-   "verified": true,
-   "role": "kol",
-   "wallet_id": null,
-   "text": "137 billion tokens served in the past 24 hours a new ATH for FLOP Network.",
-   "is_reply": false,
-   "reply_to": null,
-   "vip": false,
-   "quote": null,
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HaQ3zJZa4AADWPl.jpg?name=orig",
-     "alt": ""
-    }
-   ],
-   "created_at": "2026-12-24T00:21:03Z",
-   "ts": 1798071663,
-   "metrics": {
-    "likes": 66,
-    "reposts": 5,
-    "replies": 19,
-    "quotes": 2,
-    "bookmarks": 2,
-    "views": 37943
-   },
-   "metrics_at": "2026-12-24T12:16:10+00:00",
-   "coin_match": "none",
-   "coins": [],
-   "first_seen": 1798073953,
-   "kw": [
-    "ath",
-    "flop",
-    "flopnetwork",
-    "network"
    ]
   },
   {
