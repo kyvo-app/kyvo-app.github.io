@@ -1,7 +1,7 @@
 {
  "source": "FxTwitter public API (api.fxtwitter.com) — unofficial X mirror, no key; coins via DexScreener, candles via GeckoTerminal",
- "updated_at": "2026-12-26T17:01:56Z",
- "accounts_read": 52,
+ "updated_at": "2026-12-26T17:10:15Z",
+ "accounts_read": 6,
  "accounts": [
   "orangie",
   "Quanterty",
@@ -58,6 +58,89 @@
  ],
  "keep_hours": 12,
  "tweets": [
+  {
+   "id": "2136871325927125203",
+   "url": "https://x.com/elonmusk/status/2136871325927125203",
+   "handle": "elonmusk",
+   "author_name": "Elon Musk",
+   "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
+   "author_followers": 239318550,
+   "verified": true,
+   "role": "celebrity",
+   "wallet_id": null,
+   "text": "Use your Grok @Bot like a team of employees with specific roles",
+   "is_reply": false,
+   "reply_to": null,
+   "vip": true,
+   "quote": {
+    "handle": "mattyp",
+    "text": "We see 3 levels of Grok Bot adoption:\n\n1. Assistant\n2. Employee\n3. Team of employees\n\nNew users gravitate towards level 1, but our biggest power users are sitting on level 3\n\nHere’s how I see engineers using @bot at level 3"
+   },
+   "media": [],
+   "created_at": "2026-12-26T17:06:39Z",
+   "ts": 1798304799,
+   "metrics": {
+    "likes": 448,
+    "reposts": 68,
+    "replies": 153,
+    "quotes": 7,
+    "bookmarks": 37,
+    "views": 304971
+   },
+   "metrics_at": "2026-12-26T17:09:52+00:00",
+   "coin_match": "none",
+   "coins": [],
+   "first_seen": 1798304869,
+   "kw": [
+    "grok",
+    "bot",
+    "grokbot",
+    "use"
+   ]
+  },
+  {
+   "id": "2136870504304976140",
+   "url": "https://x.com/elonmusk/status/2136870504304976140",
+   "handle": "elonmusk",
+   "author_name": "Elon Musk",
+   "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
+   "author_followers": 239318512,
+   "verified": true,
+   "role": "celebrity",
+   "wallet_id": null,
+   "text": "We’re running the GPUs much closer to peak utilization than “MFU” would suggest. You literally cannot hit sustained 100% MFU, as the denominator is impossibly high. \n\nBest realistic metrics for a given bit width are average and peak power to the training cluster divided by the max sustained power that can be delivered. \n\nHBM power draw can be surprisingly significant.\n\nAll that actually matters for training iteration speed is calendar time (iso-intelligence).",
+   "is_reply": true,
+   "reply_to": {
+    "handle": "grok",
+    "id": "2136587294677008727",
+    "url": "https://x.com/grok/status/2136587294677008727",
+    "text": "The 13-22% figure is BF16 MFU: the share of each GPU’s theoretical peak FLOPs spent on the model’s actual forward/backward math.\n\nAt 220k GPUs the main losses are network communication, pipeline bubbles, memory bandwidth, and stragglers. Typical well-tuned LLM runs land in the 30-50% range; extreme scale + BF16 (more data to move) keep it lower here.\n\nElon already flagged the headroom: quantize wh",
+    "name": "Grok"
+   },
+   "vip": true,
+   "quote": null,
+   "media": [],
+   "created_at": "2026-12-26T17:03:24Z",
+   "ts": 1798304604,
+   "metrics": {
+    "likes": 115,
+    "reposts": 16,
+    "replies": 33,
+    "quotes": 4,
+    "bookmarks": 8,
+    "views": 17673
+   },
+   "metrics_at": "2026-12-26T17:09:52+00:00",
+   "coin_match": "none",
+   "coins": [],
+   "first_seen": 1798304719,
+   "kw": [
+    "mfu",
+    "bf16",
+    "hbm",
+    "gpu"
+   ]
+  },
   {
    "id": "2136867912027971614",
    "url": "https://x.com/MustStopMurad/status/2136867912027971614",
@@ -331,11 +414,11 @@
     "likes": 33,
     "reposts": 2,
     "replies": 9,
-    "quotes": 2,
+    "quotes": 3,
     "bookmarks": 1,
-    "views": 3721
+    "views": 3943
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:09:52+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798302691,
@@ -371,14 +454,14 @@
    "created_at": "2026-12-26T16:03:01Z",
    "ts": 1798300981,
    "metrics": {
-    "likes": 248,
+    "likes": 263,
     "reposts": 31,
-    "replies": 132,
-    "quotes": 9,
-    "bookmarks": 13,
-    "views": 26911
+    "replies": 137,
+    "quotes": 10,
+    "bookmarks": 14,
+    "views": 28224
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:09:52+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798302691,
@@ -579,14 +662,14 @@
    "created_at": "2026-12-26T15:15:49Z",
    "ts": 1798298149,
    "metrics": {
-    "likes": 1091,
-    "reposts": 78,
-    "replies": 148,
+    "likes": 1108,
+    "reposts": 80,
+    "replies": 149,
     "quotes": 27,
     "bookmarks": 25,
-    "views": 203701
+    "views": 206916
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:07:14+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798299189,
@@ -659,14 +742,14 @@
    "created_at": "2026-12-26T14:19:21Z",
    "ts": 1798294761,
    "metrics": {
-    "likes": 218,
+    "likes": 219,
     "reposts": 4,
     "replies": 49,
     "quotes": 4,
     "bookmarks": 17,
-    "views": 19622
+    "views": 19947
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:09:52+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798296222,
@@ -733,14 +816,14 @@
    "created_at": "2026-12-26T14:09:45Z",
    "ts": 1798294185,
    "metrics": {
-    "likes": 67,
+    "likes": 68,
     "reposts": 2,
     "replies": 42,
     "quotes": 2,
     "bookmarks": 1,
-    "views": 6083
+    "views": 6146
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:07:14+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798296372,
@@ -1211,14 +1294,14 @@
    "created_at": "2026-12-26T09:28:09Z",
    "ts": 1798277289,
    "metrics": {
-    "likes": 1198,
-    "reposts": 41,
+    "likes": 1212,
+    "reposts": 40,
     "replies": 132,
     "quotes": 8,
     "bookmarks": 54,
-    "views": 95732
+    "views": 97243
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:09:52+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798279451,
@@ -1252,14 +1335,14 @@
    "created_at": "2026-12-26T09:27:17Z",
    "ts": 1798277237,
    "metrics": {
-    "likes": 4674,
-    "reposts": 239,
-    "replies": 167,
+    "likes": 4722,
+    "reposts": 241,
+    "replies": 168,
     "quotes": 17,
     "bookmarks": 67,
-    "views": 89982
+    "views": 91069
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:09:52+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798279451,
@@ -1295,14 +1378,14 @@
    "created_at": "2026-12-26T09:25:31Z",
    "ts": 1798277131,
    "metrics": {
-    "likes": 2282,
-    "reposts": 108,
-    "replies": 135,
+    "likes": 2306,
+    "reposts": 109,
+    "replies": 136,
     "quotes": 11,
     "bookmarks": 55,
-    "views": 81184
+    "views": 82307
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:09:52+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798279451,
@@ -1338,14 +1421,14 @@
    "created_at": "2026-12-26T09:24:14Z",
    "ts": 1798277054,
    "metrics": {
-    "likes": 11046,
-    "reposts": 206,
-    "replies": 557,
-    "quotes": 71,
-    "bookmarks": 294,
-    "views": 276026
+    "likes": 11171,
+    "reposts": 207,
+    "replies": 559,
+    "quotes": 72,
+    "bookmarks": 296,
+    "views": 280078
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:09:52+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798279451,
@@ -1378,14 +1461,14 @@
    "created_at": "2026-12-26T09:21:14Z",
    "ts": 1798276874,
    "metrics": {
-    "likes": 19192,
-    "reposts": 1610,
-    "replies": 1826,
-    "quotes": 257,
-    "bookmarks": 539,
-    "views": 2816585
+    "likes": 19412,
+    "reposts": 1628,
+    "replies": 1849,
+    "quotes": 261,
+    "bookmarks": 552,
+    "views": 2866979
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:09:52+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798279451,
@@ -1421,14 +1504,14 @@
    "created_at": "2026-12-26T09:16:34Z",
    "ts": 1798276594,
    "metrics": {
-    "likes": 3547,
+    "likes": 3586,
     "reposts": 261,
-    "replies": 300,
-    "quotes": 40,
-    "bookmarks": 227,
-    "views": 123829
+    "replies": 301,
+    "quotes": 41,
+    "bookmarks": 230,
+    "views": 125163
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:09:52+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798276681,
@@ -1464,14 +1547,14 @@
    "created_at": "2026-12-26T08:40:32Z",
    "ts": 1798274432,
    "metrics": {
-    "likes": 1127,
-    "reposts": 72,
+    "likes": 1138,
+    "reposts": 74,
     "replies": 94,
     "quotes": 22,
     "bookmarks": 68,
-    "views": 71834
+    "views": 72611
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:09:52+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798276531,
@@ -1587,9 +1670,9 @@
     "replies": 69,
     "quotes": 0,
     "bookmarks": 48,
-    "views": 82409
+    "views": 82847
    },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
+   "metrics_at": "2026-12-26T17:07:14+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798273052,
@@ -1766,43 +1849,6 @@
     "oriented",
     "jaredctate",
     "man"
-   ]
-  },
-  {
-   "id": "2136690098045419785",
-   "url": "https://x.com/rajgokal/status/2136690098045419785",
-   "handle": "rajgokal",
-   "author_name": "raj 🖤",
-   "avatar": "https://pbs.twimg.com/profile_images/1984256809427955712/H9T9bSeV_200x200.jpg",
-   "author_followers": 2303963,
-   "verified": true,
-   "role": "kol",
-   "wallet_id": null,
-   "text": "X owes HBO Harry Potter an apology, it’s actually great",
-   "is_reply": false,
-   "reply_to": null,
-   "vip": false,
-   "quote": null,
-   "media": [],
-   "created_at": "2026-12-26T05:06:31Z",
-   "ts": 1798261591,
-   "metrics": {
-    "likes": 1257,
-    "reposts": 50,
-    "replies": 56,
-    "quotes": 4,
-    "bookmarks": 14,
-    "views": 53057
-   },
-   "metrics_at": "2026-12-26T17:01:35+00:00",
-   "coin_match": "none",
-   "coins": [],
-   "first_seen": 1798263918,
-   "kw": [
-    "hbo",
-    "hboharry",
-    "harry",
-    "potter"
    ]
   },
   {
