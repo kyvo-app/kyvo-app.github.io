@@ -1,7 +1,7 @@
 {
  "source": "FxTwitter public API (api.fxtwitter.com) — unofficial X mirror, no key; coins via DexScreener, candles via GeckoTerminal",
- "updated_at": "2026-12-29T05:36:47Z",
- "accounts_read": 2,
+ "updated_at": "2026-12-29T05:42:53Z",
+ "accounts_read": 1,
  "accounts": [
   "orangie",
   "Quanterty",
@@ -91,8 +91,31 @@
     "views": 13234
    },
    "metrics_at": "2026-12-29T05:36:05+00:00",
-   "coin_match": "none",
-   "coins": [],
+   "coin_match": "related",
+   "coins": [
+    {
+     "chain": "solana",
+     "address": "77pdbxHY25ARa4MCsf6eoCrG5KHvAmhgU7H9hbdkSPk1",
+     "symbol": "STARMIND",
+     "name": "Starmind",
+     "image": null,
+     "mcap": 17779,
+     "liquidity": 29295.65,
+     "price_usd": 1.777e-05,
+     "change_h24": 47.49,
+     "volume_h24": 215381.14,
+     "pair": "8iCvwjgR6usKzCs6ZyTct424G1eUFkbHJMve2PuXaFov",
+     "dex": "meteora",
+     "pair_created_at": 1798522469000,
+     "dexscreener": "https://dexscreener.com/solana/8icvwjgr6uskzcs6zytct424g1eufkbhjmve2puxafov",
+     "kyvo": true,
+     "rel": "related",
+     "kw": "starmind",
+     "match": "related",
+     "alts": 0,
+     "pumping": false
+    }
+   ],
    "first_seen": 1798522444,
    "kw": [
     "nvidia",
@@ -434,11 +457,11 @@
      "symbol": "FIDEL",
      "name": "Spoderman Fidel",
      "image": null,
-     "mcap": 331965,
-     "liquidity": 42911.58,
-     "price_usd": 0.0003491,
-     "change_h24": 1326,
-     "volume_h24": 1691304.52,
+     "mcap": 382237,
+     "liquidity": 46586.02,
+     "price_usd": 0.000402,
+     "change_h24": 1542,
+     "volume_h24": 1739157.11,
      "pair": "GF4eB1AtLYPmuw9Q4CtPJNu7iTSAk3sFXMzXKpXdTGxD",
      "dex": "meteora",
      "pair_created_at": 1798519669000,
@@ -1383,11 +1406,11 @@
      "symbol": "DEXLAYER",
      "name": "DexLayer",
      "image": null,
-     "mcap": 1691,
-     "liquidity": 1700.42,
-     "price_usd": 1.755e-06,
-     "change_h24": -92.98,
-     "volume_h24": 127060.99,
+     "mcap": 1735,
+     "liquidity": 1736.27,
+     "price_usd": 1.8e-06,
+     "change_h24": -92.8,
+     "volume_h24": 127066.86,
      "pair": "5YqfaKeL3mAFVtBsUhryDJ8bsGBJv9xfdPpgadMiTWVQ",
      "dex": "pumpfun",
      "pair_created_at": 1798512020000,
@@ -1403,7 +1426,7 @@
      "vol_after": 77530,
      "hours_after": 3.08,
      "measured_at": 1798521963,
-     "chg_since_launch": -30.2
+     "chg_since_launch": -28.4
     }
    ],
    "first_seen": 1798512437,
@@ -3271,9 +3294,9 @@
     "replies": 37,
     "quotes": 2,
     "bookmarks": 0,
-    "views": 7167
+    "views": 7191
    },
-   "metrics_at": "2026-12-29T05:36:05+00:00",
+   "metrics_at": "2026-12-29T05:42:13+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798492553,
