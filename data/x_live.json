@@ -1,7 +1,7 @@
 {
  "source": "FxTwitter public API (api.fxtwitter.com) — unofficial X mirror, no key; coins via DexScreener, candles via GeckoTerminal",
- "updated_at": "2026-12-29T14:01:50Z",
- "accounts_read": 52,
+ "updated_at": "2026-12-29T14:12:46Z",
+ "accounts_read": 4,
  "accounts": [
   "orangie",
   "Quanterty",
@@ -431,14 +431,14 @@
    "created_at": "2026-12-29T13:14:41Z",
    "ts": 1798550081,
    "metrics": {
-    "likes": 26,
+    "likes": 34,
     "reposts": 3,
-    "replies": 17,
+    "replies": 19,
     "quotes": 1,
     "bookmarks": 0,
-    "views": 4214
+    "views": 4775
    },
-   "metrics_at": "2026-12-29T14:01:14+00:00",
+   "metrics_at": "2026-12-29T14:12:06+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798551096,
@@ -564,11 +564,11 @@
      "symbol": "ANTB",
      "name": "Anthropic",
      "image": null,
-     "mcap": 30881438,
-     "liquidity": 624116.49,
-     "price_usd": 155.95,
-     "change_h24": -0.85,
-     "volume_h24": 539299.16,
+     "mcap": 30968703,
+     "liquidity": 624621.04,
+     "price_usd": 156.39,
+     "change_h24": -0.76,
+     "volume_h24": 529473.04,
      "pair": "0x5AFB6E189A268c6adFC9DA13CA13e3BA91171a31",
      "dex": "pancakeswap",
      "pair_created_at": 1795113544000,
@@ -577,7 +577,13 @@
      "match": "cashtag",
      "rel": "named",
      "mention": "$ANTB",
-     "pumping": false
+     "pumping": false,
+     "px_at_tweet": 155.335447624487,
+     "vol_1h_before": 5301,
+     "vol_after": 13358,
+     "hours_after": 1.18,
+     "measured_at": 1798553393,
+     "chg_since_tweet": 0.7
     }
    ],
    "first_seen": 1798551096,
@@ -1181,11 +1187,11 @@
      "symbol": "USELESS",
      "name": "USELESS COIN",
      "image": "https://cdn.dexscreener.com/cms/images/4f8af59f26d45252fb4379d4b1a1e61d0b419fd34dab2ec9f3ba77585d1783cb?width=800&height=800&quality=95&format=auto",
-     "mcap": 109229869,
-     "liquidity": 2679331.46,
-     "price_usd": 0.1092,
-     "change_h24": -5.46,
-     "volume_h24": 380552.14,
+     "mcap": 109132329,
+     "liquidity": 2676112.91,
+     "price_usd": 0.1091,
+     "change_h24": -5.39,
+     "volume_h24": 378118.51,
      "pair": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
      "dex": "raydium",
      "pair_created_at": 1746886996000,
@@ -1200,7 +1206,7 @@
      "vol_after": 33889,
      "hours_after": 3.85,
      "measured_at": 1798551096,
-     "chg_since_tweet": -2.3
+     "chg_since_tweet": -2.4
     }
    ],
    "first_seen": 1798538422,
@@ -1225,14 +1231,14 @@
    "created_at": "2026-12-29T08:59:37Z",
    "ts": 1798534777,
    "metrics": {
-    "likes": 142,
-    "reposts": 16,
+    "likes": 143,
+    "reposts": 15,
     "replies": 54,
     "quotes": 1,
     "bookmarks": 1,
-    "views": 7112
+    "views": 7216
    },
-   "metrics_at": "2026-12-29T14:01:14+00:00",
+   "metrics_at": "2026-12-29T14:12:06+00:00",
    "coin_match": "none",
    "coins": [],
    "first_seen": 1798535699,
@@ -1573,11 +1579,11 @@
      "symbol": "PUMP",
      "name": "Pump",
      "image": "https://cdn.dexscreener.com/cms/images/a0d07b12d0c34be414b8ac98a827ff862cfd684554c8da4c63fa647eef0af501?width=800&height=800&quality=95&format=auto",
-     "mcap": 1194023611,
-     "liquidity": 21289162.43,
-     "price_usd": 0.003441,
-     "change_h24": 9.5,
-     "volume_h24": 3416316.28,
+     "mcap": 1199321380,
+     "liquidity": 29176.89,
+     "price_usd": 0.003456,
+     "change_h24": 10.3,
+     "volume_h24": 557864.9,
      "pair": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
      "dex": "pumpswap",
      "pair_created_at": 1752512149000,
@@ -1592,7 +1598,7 @@
      "vol_after": 738473,
      "hours_after": 6.55,
      "measured_at": 1798551732,
-     "chg_since_tweet": -0.8
+     "chg_since_tweet": -0.3
     }
    ],
    "first_seen": 1798528684,
@@ -2340,8 +2346,8 @@
      "pre_launch": true,
      "px_at_launch": 2.4786493943856394e-05,
      "vol_after": 25969,
-     "hours_after": 8.97,
-     "measured_at": 1798551569,
+     "hours_after": 9.48,
+     "measured_at": 1798553393,
      "chg_since_launch": -2.5,
      "pumping": false
     }
